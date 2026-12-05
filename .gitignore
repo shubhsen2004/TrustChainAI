@@ -10,3 +10,6 @@ artifacts/audit_log/*.jsonl
 
 data/synthetic/applicants.csv
 data/synthetic/documents.jsonl
+
+data/synthetic/applicants.csv
+data/synthetic/documents.jsonl
