@@ -54,7 +54,12 @@ class DecisionPipeline:
         return cls(bundle, policy["rules"], config["confidence"])
 
     def evaluate(self, applicant: Mapping[str, object], documents: Iterable[dict]) -> DecisionResult:
-        evidence = tuple(extract_evidence(documents))
+        return self.evaluate_evidence(applicant, extract_evidence(documents))
+
+    def evaluate_evidence(
+        self, applicant: Mapping[str, object], claims: Iterable[Evidence],
+    ) -> DecisionResult:
+        evidence = tuple(claims)
         conflicts = tuple(detect_conflicts(evidence))
         missing = tuple(detect_missing(evidence))
         kyc = [claim.value for claim in evidence if claim.source == "kyc" and claim.field == "kyc_verified"]
