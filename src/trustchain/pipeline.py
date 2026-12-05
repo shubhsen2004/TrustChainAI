@@ -6,6 +6,9 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
+from trustchain.audit.hashchain import AuditChain
+from trustchain.audit.trace import build_trace
+
 from trustchain.decision.confidence import compose_confidence
 from trustchain.decision.engine import DecisionAssessment
 from trustchain.decision.policy import Decision, evaluate_policy
@@ -32,6 +35,15 @@ class DecisionPipeline:
         self.bundle = bundle
         self.rules = rules
         self.confidence_settings = confidence_settings
+
+    def evaluate_and_record(
+        self, applicant: Mapping[str, object], documents: Iterable[dict], chain: AuditChain,
+    ) -> dict:
+        result = self.evaluate(applicant, documents)
+        trace = chain.append(build_trace(result, self.bundle, self.confidence_settings))
+        if not trace["audit_checks"]["invariants_passed"]:
+            raise ValueError(f"Decision {trace['decision_id']} failed its audit")
+        return trace
 
     @classmethod
     def from_project(cls, root: str | Path) -> "DecisionPipeline":

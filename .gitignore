@@ -6,6 +6,7 @@ __pycache__/
 data/raw/*
 !data/raw/.gitkeep
 artifacts/audit_log/*.jsonl
+artifacts/audit_log/*.lock
 .DS_Store
 
 data/synthetic/applicants.csv
