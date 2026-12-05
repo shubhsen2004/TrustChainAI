@@ -4,7 +4,7 @@ TrustChain is a self-auditing loan decision demo for SNH-AI-05. It combines a ca
 
 ## Run locally
 
-Use Python 3.11 or later. From the repository root in PowerShell:
+Use Python 3.13. From the repository root in PowerShell:
 
 ```powershell
 python -m venv .venv
