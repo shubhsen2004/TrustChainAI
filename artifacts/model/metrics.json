@@ -1,0 +1,32 @@
+{
+  "model_kind": "xgboost",
+  "calibration": "platt",
+  "sizes": {
+    "fit": 7006,
+    "calibration": 3003,
+    "test": 9991
+  },
+  "test_metrics": {
+    "raw": {
+      "auc": 0.7115,
+      "brier": 0.11605,
+      "ece": 0.02528,
+      "mean_predicted": 0.1463,
+      "observed_rate": 0.1452
+    },
+    "platt": {
+      "auc": 0.7115,
+      "brier": 0.11521,
+      "ece": 0.01241,
+      "mean_predicted": 0.1538,
+      "observed_rate": 0.1452
+    },
+    "isotonic": {
+      "auc": 0.7097,
+      "brier": 0.11569,
+      "ece": 0.01712,
+      "mean_predicted": 0.1536,
+      "observed_rate": 0.1452
+    }
+  }
+}
