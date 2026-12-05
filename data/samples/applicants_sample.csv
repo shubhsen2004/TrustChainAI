@@ -1,0 +1,501 @@
+applicant_id,issue_date,loan_amnt,term_months,int_rate,annual_inc,monthly_income,dti_ratio,emp_length_years,home_ownership,purpose,fico,delinq_2yrs,open_acc,revol_util,default,applicant_name,age,employer_name,city,kyc_verified,has_income_conflict,has_address_conflict,has_employer_conflict,has_stale_doc,missing_items,n_missing,n_conflicts,split
+A-0000053,2015-01-05,204600.0,36,11.16,417200.0,34800.0,0.2634,4,RENT,small_business,804.0,0,13,0.3751,0,Aditya Das,34,Kaveri Constructions,Bengaluru,True,False,False,False,False,salary_slip|itr,2,0,train
+A-0000075,2015-01-06,194600.0,36,11.54,762700.0,63600.0,0.2447,0,MORTGAGE,debt_consolidation,706.0,1,13,0.8004,0,Sneha Jha,28,BrightPath Logistics,Mumbai,True,False,False,False,False,,0,0,train
+A-0000093,2015-01-07,177000.0,60,18.78,319500.0,26600.0,0.2504,0,MORTGAGE,medical,650.0,0,9,0.6917,1,Sneha Mishra,38,Orion Plastics,Pune,True,False,False,False,False,,0,0,train
+A-0000118,2015-01-08,207100.0,36,11.21,421500.0,35100.0,0.3105,10,OWN,other,722.0,0,5,0.6515,0,Isha Gupta,42,Metro Auto Parts,Ranchi,True,False,False,False,False,,0,0,train
+A-0000141,2015-01-10,148700.0,60,15.32,294600.0,24600.0,0.2633,3,MORTGAGE,car,703.0,0,11,0.0,0,Aditya Jha,40,Jupiter Packaging,Ranchi,True,False,False,False,False,,0,0,train
+A-0000193,2015-01-13,179700.0,36,15.32,511600.0,42600.0,0.2768,4,RENT,major_purchase,718.0,0,11,0.3411,0,Sanjay Mehta,21,Kaveri Constructions,Indore,True,False,False,False,False,,0,0,train
+A-0000297,2015-01-20,137400.0,60,12.34,419100.0,34900.0,0.2561,5,OWN,medical,732.0,0,14,0.3094,0,Deepak Sharma,40,Metro Auto Parts,Pune,True,False,False,False,False,,0,0,train
+A-0000322,2015-01-22,216800.0,36,10.07,551400.0,46000.0,0.2893,6,RENT,credit_card,714.0,0,9,0.4067,0,Priya Iyer,35,Horizon IT Services,Nagpur,False,False,False,True,False,,0,1,train
+A-0000351,2015-01-24,322900.0,36,12.85,803000.0,66900.0,0.2114,6,MORTGAGE,home_improvement,708.0,0,12,0.537,0,Aditya Iyer,41,Falcon Retail Pvt Ltd,Pune,True,False,False,False,False,,0,0,train
+A-0000409,2015-01-27,91400.0,60,14.7,463400.0,38600.0,0.3142,9,MORTGAGE,medical,700.0,0,10,0.2286,0,Meera Jha,35,Horizon IT Services,Nagpur,True,False,True,False,False,,0,1,train
+A-0000397,2015-01-27,201700.0,36,13.24,624400.0,52000.0,0.035,10,MORTGAGE,debt_consolidation,739.0,0,13,0.3024,0,Vivaan Yadav,21,Jupiter Packaging,Chennai,True,True,False,False,False,,0,1,train
+A-0000438,2015-01-29,206100.0,36,8.82,431300.0,35900.0,0.2246,7,RENT,other,767.0,0,12,0.1746,0,Meera Jha,35,Jupiter Packaging,Lucknow,True,False,False,False,False,itr,1,0,train
+A-0000478,2015-02-01,182100.0,36,14.48,434300.0,36200.0,0.1964,0,MORTGAGE,car,710.0,0,8,0.7466,0,Aarav Iyer,25,Nova Digital Solutions,Chennai,True,False,True,False,False,,0,1,train
+A-0000503,2015-02-02,179500.0,60,16.17,419700.0,35000.0,0.2316,2,RENT,medical,672.0,0,10,0.3108,0,Priya Joshi,51,BrightPath Logistics,Pune,True,False,False,False,False,,0,0,train
+A-0000681,2015-02-15,400000.0,36,12.71,1057800.0,88200.0,0.2958,6,MORTGAGE,debt_consolidation,678.0,0,10,0.2834,0,Anjali Yadav,51,Pinnacle Finance Services,Chandigarh,True,False,False,False,False,,0,0,train
+A-0000738,2015-02-18,259100.0,60,15.17,681000.0,56800.0,0.1349,8,MORTGAGE,medical,733.0,0,6,0.3797,0,Isha Gupta,34,GreenLeaf Pharma,Bengaluru,True,False,False,False,False,,0,0,train
+A-0000807,2015-02-24,87600.0,36,13.94,430400.0,35900.0,0.0774,10,MORTGAGE,credit_card,696.0,0,16,0.3132,1,Sunita Yadav,39,Delta Engineering Works,Nagpur,True,False,False,False,False,salary_slip|itr,2,0,train
+A-0000828,2015-02-25,60500.0,36,16.89,273300.0,22800.0,0.2087,10,RENT,medical,689.0,0,9,0.2387,0,Amit Gupta,30,Delta Engineering Works,Delhi,True,False,False,False,False,,0,0,train
+A-0000882,2015-03-02,275500.0,36,14.36,468700.0,39100.0,0.2723,9,RENT,car,705.0,1,10,0.6713,0,Rohan Patel,34,Orion Plastics,Delhi,True,False,False,False,False,,0,0,train
+A-0000928,2015-03-05,65100.0,36,11.76,147400.0,12300.0,0.1812,7,RENT,major_purchase,774.0,0,11,0.424,0,Karan Mehta,41,Orion Plastics,Mumbai,True,False,False,False,False,,0,0,train
+A-0000936,2015-03-06,74700.0,36,18.77,404800.0,33700.0,0.2639,2,RENT,major_purchase,648.0,1,7,0.8221,0,Anjali Chopra,34,Lotus Hospitality,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0000940,2015-03-07,49700.0,36,16.45,176900.0,14700.0,0.2441,4,MORTGAGE,debt_consolidation,660.0,0,12,0.9157,1,Karan Sharma,41,Nova Digital Solutions,Chennai,True,False,False,True,False,,0,1,train
+A-0000946,2015-03-08,193500.0,36,13.37,324800.0,27100.0,0.0792,3,MORTGAGE,credit_card,668.0,0,11,0.6837,0,Priya Verma,22,Jupiter Packaging,Hyderabad,True,False,False,False,True,,0,0,train
+A-0000969,2015-03-09,238800.0,60,18.02,585200.0,48800.0,0.2225,7,MORTGAGE,debt_consolidation,668.0,0,3,0.5379,0,Meera Verma,57,BrightPath Logistics,Ahmedabad,True,False,False,False,False,salary_slip,1,0,train
+A-0001013,2015-03-11,140200.0,60,11.48,588100.0,49000.0,0.2291,2,MORTGAGE,credit_card,733.0,0,12,0.472,0,Neha Sharma,44,Metro Auto Parts,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0001014,2015-03-11,150100.0,36,16.81,407600.0,34000.0,0.0901,7,RENT,small_business,665.0,0,10,0.0,0,Sanjay Iyer,43,Pinnacle Finance Services,Lucknow,True,False,False,False,False,,0,0,train
+A-0001060,2015-03-15,168500.0,36,14.05,325300.0,27100.0,0.2195,9,RENT,credit_card,693.0,0,8,0.4751,0,Pooja Chopra,19,Metro Auto Parts,Bengaluru,True,False,False,False,True,,0,0,train
+A-0001131,2015-03-21,224900.0,60,11.95,771100.0,64300.0,0.2251,7,RENT,other,738.0,0,11,0.9756,1,Sanjay Kumar,30,Delta Engineering Works,Lucknow,True,True,False,False,False,itr,1,1,train
+A-0001136,2015-03-21,175000.0,36,15.08,409600.0,34100.0,0.2103,2,MORTGAGE,credit_card,668.0,2,13,0.7461,0,Sunita Gupta,36,EverGreen Agro,Bengaluru,True,False,False,False,False,itr,1,0,train
+A-0001258,2015-03-31,44300.0,36,17.72,195000.0,16200.0,0.0898,6,MORTGAGE,credit_card,632.0,0,21,0.7095,1,Riya Joshi,43,GreenLeaf Pharma,Jaipur,True,False,False,False,False,,0,0,train
+A-0001273,2015-03-31,153900.0,60,14.12,543500.0,45300.0,0.2017,4,RENT,medical,674.0,0,19,0.4141,0,Neha Kumar,31,Nova Digital Solutions,Ranchi,True,False,False,True,False,,0,1,train
+A-0001279,2015-04-01,269400.0,60,13.64,495200.0,41300.0,0.2595,3,MORTGAGE,small_business,711.0,0,12,0.2644,0,Divya Sharma,41,Nova Digital Solutions,Jaipur,True,False,False,False,False,salary_slip,1,0,train
+A-0001337,2015-04-05,285200.0,36,16.13,576900.0,48100.0,0.2234,0,RENT,debt_consolidation,700.0,0,16,0.6916,0,Meera Iyer,47,Metro Auto Parts,Jaipur,True,False,False,True,False,itr,1,1,train
+A-0001346,2015-04-05,144600.0,60,16.22,652900.0,54400.0,0.2573,4,MORTGAGE,car,670.0,0,7,0.5954,0,Aarav Mishra,29,EverGreen Agro,Jaipur,False,False,False,False,False,,0,0,train
+A-0001371,2015-04-07,151000.0,36,16.62,541700.0,45100.0,0.1071,5,RENT,small_business,652.0,0,14,0.3317,0,Anjali Nair,39,GreenLeaf Pharma,Lucknow,True,False,False,False,True,itr,1,0,train
+A-0001449,2015-04-13,258800.0,36,16.03,588300.0,49000.0,0.1563,7,MORTGAGE,credit_card,667.0,0,13,0.3796,1,Priya Yadav,45,Delta Engineering Works,Hyderabad,True,False,False,False,False,,0,0,train
+A-0001453,2015-04-13,400000.0,60,15.04,901000.0,75100.0,0.1611,3,RENT,credit_card,668.0,1,12,0.5941,0,Pooja Das,41,BrightPath Logistics,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0001489,2015-04-16,112500.0,36,16.47,276900.0,23100.0,0.0749,6,OWN,major_purchase,705.0,0,14,0.6544,0,Priya Reddy,41,Lotus Hospitality,Hyderabad,True,False,False,False,False,,0,0,train
+A-0001512,2015-04-18,156700.0,36,13.34,402800.0,33600.0,0.2019,4,RENT,car,737.0,0,12,0.5121,0,Manish Iyer,23,Falcon Retail Pvt Ltd,Lucknow,True,True,False,False,False,,0,1,train
+A-0001534,2015-04-19,137500.0,36,16.88,368400.0,30700.0,0.1568,5,RENT,credit_card,705.0,1,7,0.8184,0,Isha Mishra,43,Jupiter Packaging,Patna,True,True,False,False,False,,0,1,train
+A-0001569,2015-04-21,171400.0,60,13.29,434100.0,36200.0,0.2027,3,MORTGAGE,other,707.0,0,8,0.6983,0,Isha Reddy,37,Kaveri Constructions,Chennai,True,False,False,False,False,,0,0,train
+A-0001624,2015-04-25,400000.0,60,18.46,1017100.0,84800.0,0.0548,7,RENT,major_purchase,600.0,1,14,0.8734,1,Sneha Das,22,Cedar Foods Ltd,Mumbai,True,False,False,False,False,,0,0,train
+A-0001633,2015-04-26,374100.0,60,17.38,892800.0,74400.0,0.0381,10,MORTGAGE,other,654.0,0,13,0.5436,0,Rahul Reddy,58,Metro Auto Parts,Hyderabad,True,False,False,False,False,salary_slip,1,0,train
+A-0001657,2015-04-27,186300.0,36,10.13,580500.0,48400.0,0.1099,1,RENT,credit_card,774.0,0,7,0.3574,0,Anjali Mishra,34,Kaveri Constructions,Mumbai,True,False,False,False,False,,0,0,train
+A-0001710,2015-05-02,142500.0,60,17.94,252200.0,21000.0,0.2862,3,MORTGAGE,debt_consolidation,659.0,1,11,0.3915,1,Aarav Mehta,30,EverGreen Agro,Indore,True,False,False,False,False,,0,0,train
+A-0001727,2015-05-03,108400.0,36,11.29,329300.0,27400.0,0.2334,9,RENT,other,714.0,0,10,0.6533,1,Pooja Patel,49,Delta Engineering Works,Mumbai,True,False,False,False,False,,0,0,train
+A-0001815,2015-05-08,54200.0,36,13.12,192400.0,16000.0,0.3103,9,OWN,major_purchase,723.0,1,6,0.8045,0,Deepak Singh,23,Lotus Hospitality,Hyderabad,True,False,False,False,False,,0,0,train
+A-0001802,2015-05-08,140800.0,60,14.87,301200.0,25100.0,0.1891,9,MORTGAGE,small_business,700.0,0,7,0.5262,0,Anjali Patel,45,Cedar Foods Ltd,Ahmedabad,True,False,False,False,False,bank_statement,1,0,train
+A-0001901,2015-05-14,177800.0,60,15.99,688900.0,57400.0,0.1468,1,MORTGAGE,other,689.0,0,14,0.4431,0,Anjali Mehta,21,Kaveri Constructions,Jaipur,True,False,False,False,False,,0,0,train
+A-0001958,2015-05-18,400000.0,36,14.78,1134800.0,94600.0,0.2003,10,RENT,car,701.0,0,13,0.4855,0,Anjali Kumar,30,Horizon IT Services,Delhi,True,False,False,False,False,,0,0,train
+A-0001978,2015-05-20,32700.0,36,15.83,227600.0,19000.0,0.2937,1,MORTGAGE,major_purchase,688.0,0,8,0.4633,1,Sanjay Gupta,34,GreenLeaf Pharma,Delhi,True,False,False,False,False,,0,0,train
+A-0001981,2015-05-21,22900.0,60,15.53,223700.0,18600.0,0.0,2,MORTGAGE,home_improvement,681.0,0,12,0.4597,0,Neha Mishra,32,Jupiter Packaging,Mumbai,True,False,False,False,False,itr,1,0,train
+A-0001997,2015-05-22,390400.0,36,7.85,1907000.0,158900.0,0.1428,8,RENT,medical,774.0,0,11,0.9171,0,Sneha Kumar,24,Orion Plastics,Nagpur,True,True,True,False,False,,0,2,train
+A-0002043,2015-05-26,149400.0,60,14.09,503200.0,41900.0,0.1561,10,MORTGAGE,credit_card,696.0,0,15,0.5439,0,Arjun Joshi,44,Kaveri Constructions,Delhi,True,False,False,False,False,itr,1,0,train
+A-0002104,2015-05-31,249900.0,36,13.64,498400.0,41500.0,0.0949,3,RENT,small_business,723.0,0,6,0.2002,0,Divya Sharma,36,Kaveri Constructions,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0002130,2015-06-02,269600.0,36,16.5,646600.0,53900.0,0.2324,8,RENT,car,681.0,0,6,0.3542,0,Ananya Reddy,60,Cedar Foods Ltd,Hyderabad,True,False,False,False,False,,0,0,train
+A-0002129,2015-06-02,133900.0,36,17.88,425000.0,35400.0,0.3259,2,RENT,major_purchase,671.0,0,8,0.9845,0,Rahul Das,26,BrightPath Logistics,Delhi,True,False,False,False,False,,0,0,train
+A-0002133,2015-06-03,75900.0,60,13.96,231800.0,19300.0,0.185,4,RENT,medical,731.0,0,12,0.6375,0,Rohan Das,37,Apex Textiles Pvt Ltd,Chennai,True,True,False,False,False,,0,1,train
+A-0002149,2015-06-04,140200.0,36,14.03,650900.0,54200.0,0.1483,0,MORTGAGE,car,712.0,0,12,0.6012,0,Neha Nair,36,Orion Plastics,Chandigarh,True,True,False,False,True,,0,1,train
+A-0002195,2015-06-07,107300.0,36,11.92,493000.0,41100.0,0.1137,0,RENT,debt_consolidation,711.0,0,13,0.5402,0,Anjali Mishra,40,Indus Steel Traders,Pune,True,False,False,False,True,,0,0,train
+A-0002235,2015-06-10,37600.0,36,14.72,311200.0,25900.0,0.176,4,MORTGAGE,credit_card,664.0,0,17,0.0,0,Vikram Joshi,48,Indus Steel Traders,Delhi,True,False,False,False,False,,0,0,train
+A-0002250,2015-06-11,46600.0,60,10.77,461700.0,38500.0,0.2285,6,MORTGAGE,home_improvement,743.0,2,13,0.8102,0,Arjun Sharma,28,Falcon Retail Pvt Ltd,Chennai,True,True,False,False,False,bank_statement,1,1,train
+A-0002270,2015-06-12,93000.0,60,15.25,630900.0,52600.0,0.305,1,RENT,major_purchase,726.0,0,9,0.7165,0,Sanjay Patel,45,Kaveri Constructions,Chandigarh,True,False,False,False,False,,0,0,train
+A-0002294,2015-06-14,149400.0,60,15.71,347000.0,28900.0,0.0393,8,MORTGAGE,credit_card,665.0,0,5,0.0612,0,Meera Jha,41,Kaveri Constructions,Lucknow,True,False,False,False,False,,0,0,train
+A-0002300,2015-06-15,400000.0,36,18.99,1252700.0,104400.0,0.0239,2,MORTGAGE,small_business,654.0,0,15,0.4677,0,Vivaan Chopra,53,Orion Plastics,Bhopal,True,False,False,False,False,salary_slip,1,0,train
+A-0002380,2015-06-21,40600.0,60,14.0,270000.0,22500.0,0.079,7,MORTGAGE,other,686.0,0,12,0.3734,0,Aarav Kumar,33,Delta Engineering Works,Hyderabad,True,False,False,False,False,,0,0,train
+A-0002386,2015-06-21,101400.0,36,15.95,683600.0,57000.0,0.0982,6,MORTGAGE,car,707.0,0,8,0.4278,0,Karan Yadav,49,Metro Auto Parts,Bengaluru,True,False,False,False,False,,0,0,train
+A-0002454,2015-06-26,302700.0,36,18.48,780100.0,65000.0,0.2601,4,MORTGAGE,major_purchase,686.0,0,9,0.6587,0,Manish Mishra,45,Orion Plastics,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0002519,2015-06-30,204200.0,36,11.87,379500.0,31600.0,0.2514,9,OWN,medical,738.0,2,8,0.6364,0,Sanjay Das,35,Kaveri Constructions,Nagpur,True,False,False,False,False,,0,0,train
+A-0002669,2015-07-12,48500.0,36,15.26,449300.0,37400.0,0.1384,3,MORTGAGE,home_improvement,675.0,0,19,0.4099,0,Amit Sharma,48,Horizon IT Services,Mumbai,True,False,False,False,False,itr,1,0,train
+A-0002689,2015-07-13,53700.0,36,17.67,368200.0,30700.0,0.1749,2,RENT,debt_consolidation,675.0,0,13,0.251,0,Isha Singh,46,GreenLeaf Pharma,Indore,True,True,False,False,False,bank_statement,1,1,train
+A-0002703,2015-07-14,324800.0,36,16.7,904100.0,75300.0,0.2989,0,RENT,other,653.0,1,8,0.6212,0,Rohan Nair,49,Horizon IT Services,Indore,True,False,False,False,False,,0,0,train
+A-0002741,2015-07-17,96100.0,36,14.21,315500.0,26300.0,0.224,7,MORTGAGE,small_business,634.0,0,10,0.4833,1,Riya Chopra,40,Falcon Retail Pvt Ltd,Patna,True,True,False,False,False,,0,1,train
+A-0002796,2015-07-21,168600.0,36,11.5,337300.0,28100.0,0.2706,10,RENT,credit_card,726.0,1,8,0.9899,0,Deepak Reddy,21,Apex Textiles Pvt Ltd,Chandigarh,True,True,False,False,False,,0,1,train
+A-0002842,2015-07-24,323300.0,60,14.61,760100.0,63300.0,0.0975,10,MORTGAGE,major_purchase,720.0,0,7,0.16,1,Rahul Chopra,21,Jupiter Packaging,Jaipur,True,False,False,False,False,,0,0,train
+A-0002843,2015-07-24,162200.0,60,13.58,280400.0,23400.0,0.1126,4,OWN,credit_card,678.0,0,9,0.0404,0,Sanjay Das,50,Horizon IT Services,Patna,True,False,False,False,False,,0,0,train
+A-0002869,2015-07-26,242600.0,36,17.23,435100.0,36300.0,0.0841,3,RENT,medical,692.0,0,12,0.8089,1,Sneha Kumar,54,EverGreen Agro,Patna,True,False,False,False,False,bank_statement,1,0,train
+A-0002936,2015-07-30,116900.0,36,16.07,252200.0,21000.0,0.0,8,MORTGAGE,medical,704.0,0,12,0.928,0,Kavya Iyer,49,EverGreen Agro,Pune,True,False,False,False,False,,0,0,train
+A-0002935,2015-07-30,349500.0,36,16.74,583200.0,48600.0,0.1598,4,RENT,medical,672.0,0,16,0.6832,0,Aarav Singh,47,Orion Plastics,Lucknow,True,True,False,False,False,,0,1,train
+A-0002979,2015-08-02,41500.0,36,12.35,277400.0,23100.0,0.2803,0,RENT,credit_card,733.0,0,11,0.6272,0,Vikram Patel,35,Cedar Foods Ltd,Hyderabad,True,False,False,False,False,itr,1,0,train
+A-0003001,2015-08-03,400000.0,36,18.16,746500.0,62200.0,0.3362,9,RENT,medical,645.0,0,8,0.4254,0,Isha Reddy,50,Lotus Hospitality,Chennai,True,False,False,False,False,salary_slip|itr,2,0,train
+A-0003000,2015-08-03,168700.0,60,13.27,998900.0,83200.0,0.2109,0,RENT,medical,731.0,0,11,0.5229,0,Sanjay Gupta,37,Cedar Foods Ltd,Pune,True,False,False,False,False,,0,0,train
+A-0003023,2015-08-04,42600.0,36,14.14,254900.0,21200.0,0.1615,0,OWN,small_business,720.0,0,9,0.6688,0,Karan Das,39,Cedar Foods Ltd,Ranchi,True,False,True,False,False,,0,1,train
+A-0003035,2015-08-05,235600.0,36,16.09,401500.0,33500.0,0.328,5,RENT,medical,676.0,0,13,0.1819,1,Riya Iyer,35,Kaveri Constructions,Bengaluru,True,False,True,False,False,,0,1,train
+A-0003054,2015-08-06,151300.0,36,15.36,308400.0,25700.0,0.1336,10,RENT,home_improvement,673.0,0,9,0.5532,0,Sanjay Joshi,30,BrightPath Logistics,Hyderabad,True,False,False,False,False,,0,0,train
+A-0003110,2015-08-10,108700.0,36,15.44,237600.0,19800.0,0.12,2,RENT,debt_consolidation,704.0,1,13,0.7056,0,Sunita Kumar,21,Jupiter Packaging,Patna,True,False,False,False,False,,0,0,train
+A-0003172,2015-08-16,54100.0,60,13.66,227000.0,18900.0,0.1589,5,MORTGAGE,credit_card,702.0,0,8,0.2242,1,Divya Reddy,33,BrightPath Logistics,Hyderabad,True,True,False,False,False,itr,1,1,train
+A-0003211,2015-08-19,400000.0,60,19.1,827200.0,68900.0,0.3118,10,MORTGAGE,home_improvement,645.0,0,14,0.7616,1,Meera Mehta,28,EverGreen Agro,Chennai,True,False,False,False,True,itr,1,0,train
+A-0003382,2015-09-02,214700.0,36,10.89,445800.0,37200.0,0.2134,10,RENT,credit_card,702.0,1,11,0.2772,1,Sanjay Das,64,Delta Engineering Works,Patna,True,False,False,True,False,itr,1,1,train
+A-0003400,2015-09-04,282100.0,60,13.54,856900.0,71400.0,0.245,4,RENT,car,731.0,1,11,0.8799,0,Sneha Singh,46,EverGreen Agro,Kolkata,True,False,False,False,False,,0,0,train
+A-0003425,2015-09-06,400000.0,36,15.26,1143800.0,95300.0,0.1497,9,OWN,home_improvement,692.0,0,8,0.9747,0,Anjali Nair,36,Orion Plastics,Jaipur,True,False,False,False,False,,0,0,train
+A-0003494,2015-09-11,341700.0,36,14.3,698300.0,58200.0,0.152,1,OWN,major_purchase,682.0,0,16,0.8068,0,Aditya Reddy,39,Falcon Retail Pvt Ltd,Jaipur,True,False,False,False,False,,0,0,train
+A-0003508,2015-09-12,81000.0,36,10.94,299700.0,25000.0,0.2266,9,RENT,debt_consolidation,731.0,0,12,0.431,0,Rahul Singh,53,Falcon Retail Pvt Ltd,Indore,True,True,False,False,False,,0,1,train
+A-0003559,2015-09-16,160300.0,36,10.07,413900.0,34500.0,0.1375,0,OWN,home_improvement,773.0,0,16,0.6245,0,Arjun Patel,23,Indus Steel Traders,Bhopal,True,False,False,False,False,salary_slip,1,0,train
+A-0003567,2015-09-17,153300.0,36,12.36,1256700.0,104700.0,0.2392,7,OWN,other,696.0,0,19,0.4492,0,Aditya Kumar,53,Lotus Hospitality,Bhopal,True,False,False,False,False,salary_slip,1,0,train
+A-0003579,2015-09-17,339600.0,60,17.12,628000.0,52300.0,0.1143,7,MORTGAGE,other,642.0,1,14,0.6861,1,Meera Mehta,25,Apex Textiles Pvt Ltd,Chandigarh,True,True,False,False,False,,0,1,train
+A-0003586,2015-09-18,216000.0,60,16.16,880000.0,73300.0,0.2399,1,RENT,major_purchase,679.0,0,7,0.0,0,Amit Nair,58,Pinnacle Finance Services,Pune,True,False,False,False,False,itr,1,0,train
+A-0003602,2015-09-18,288200.0,60,16.13,589100.0,49100.0,0.0791,5,MORTGAGE,small_business,675.0,0,7,0.9059,0,Pooja Nair,41,Lotus Hospitality,Ahmedabad,True,False,False,True,False,,0,1,train
+A-0003654,2015-09-23,400000.0,36,13.88,1105200.0,92100.0,0.1133,7,RENT,car,701.0,0,13,0.4178,1,Aditya Patel,51,Pinnacle Finance Services,Ahmedabad,True,False,False,False,False,bank_statement,1,0,train
+A-0003652,2015-09-23,148900.0,36,17.34,363800.0,30300.0,0.4931,1,MORTGAGE,home_improvement,661.0,1,15,0.6722,1,Sunita Iyer,35,Horizon IT Services,Nagpur,True,False,False,False,False,,0,0,train
+A-0003672,2015-09-24,43400.0,60,16.3,389000.0,32400.0,0.1594,3,OWN,small_business,697.0,0,11,0.5023,0,Amit Kumar,21,Nova Digital Solutions,Bengaluru,True,True,False,False,False,salary_slip,1,1,train
+A-0003797,2015-10-03,108900.0,36,13.86,488900.0,40700.0,0.0575,6,MORTGAGE,other,713.0,0,14,0.4317,1,Sneha Kumar,53,Lotus Hospitality,Indore,True,False,False,False,False,,0,0,train
+A-0003874,2015-10-08,155100.0,60,13.89,969000.0,80800.0,0.1292,5,MORTGAGE,other,674.0,1,9,0.1549,0,Isha Patel,24,Delta Engineering Works,Ranchi,True,True,True,False,False,,0,2,train
+A-0003866,2015-10-08,164100.0,60,12.21,602400.0,50200.0,0.2621,3,MORTGAGE,debt_consolidation,718.0,0,16,0.2126,0,Anjali Reddy,56,Pinnacle Finance Services,Patna,True,False,False,False,False,salary_slip,1,0,train
+A-0003894,2015-10-09,223600.0,60,15.41,1328800.0,110700.0,0.0477,8,RENT,debt_consolidation,672.0,0,13,0.8959,0,Sunita Mehta,34,Kaveri Constructions,Delhi,True,False,False,False,False,,0,0,train
+A-0003934,2015-10-12,249600.0,36,14.27,594800.0,49600.0,0.1839,0,MORTGAGE,medical,701.0,0,12,0.4363,1,Neha Kumar,38,Horizon IT Services,Lucknow,True,False,False,False,False,,0,0,train
+A-0003971,2015-10-15,143900.0,36,11.23,378700.0,31600.0,0.1218,2,RENT,car,696.0,0,8,0.5615,0,Arjun Yadav,52,BrightPath Logistics,Pune,True,False,False,False,False,itr,1,0,train
+A-0003999,2015-10-17,400000.0,36,15.2,855500.0,71300.0,0.4131,8,RENT,medical,721.0,1,5,0.7932,0,Rohan Gupta,40,Falcon Retail Pvt Ltd,Chennai,True,False,False,False,False,,0,0,train
+A-0004058,2015-10-21,174400.0,36,13.04,303400.0,25300.0,0.1982,3,RENT,credit_card,736.0,0,11,0.7498,0,Arjun Iyer,32,Indus Steel Traders,Mumbai,True,False,False,False,False,,0,0,train
+A-0004117,2015-10-25,172600.0,36,19.92,341400.0,28400.0,0.1063,4,RENT,debt_consolidation,652.0,1,15,0.7343,1,Rahul Verma,55,Lotus Hospitality,Bengaluru,True,False,False,False,True,salary_slip,1,0,train
+A-0004128,2015-10-26,254000.0,36,15.63,771700.0,64300.0,0.1833,1,MORTGAGE,other,685.0,0,13,0.8149,0,Deepak Das,40,Apex Textiles Pvt Ltd,Lucknow,True,False,True,False,False,,0,1,train
+A-0004186,2015-10-30,400000.0,36,15.05,1407700.0,117300.0,0.1737,2,MORTGAGE,medical,706.0,0,9,0.5951,1,Deepak Das,24,GreenLeaf Pharma,Hyderabad,True,False,False,False,False,,0,0,train
+A-0004345,2015-11-10,151200.0,60,16.57,457000.0,38100.0,0.0,9,OWN,credit_card,653.0,2,9,1.0575,0,Meera Singh,26,Pinnacle Finance Services,Jaipur,True,False,False,False,True,,0,0,train
+A-0004361,2015-11-11,37500.0,36,16.14,252100.0,21000.0,0.2283,10,MORTGAGE,small_business,684.0,1,10,0.1557,0,Priya Jha,40,Nova Digital Solutions,Mumbai,True,False,False,False,False,,0,0,train
+A-0004352,2015-11-11,33800.0,60,17.03,176300.0,14700.0,0.1418,2,RENT,medical,649.0,0,10,0.6201,0,Aarav Verma,38,Jupiter Packaging,Chennai,True,False,False,False,False,salary_slip,1,0,train
+A-0004404,2015-11-14,400000.0,60,17.72,1328900.0,110700.0,0.2232,4,RENT,car,696.0,1,13,0.2314,0,Sunita Sharma,38,GreenLeaf Pharma,Mumbai,True,False,False,False,False,itr,1,0,train
+A-0004423,2015-11-16,177800.0,36,13.01,566400.0,47200.0,0.0058,3,MORTGAGE,home_improvement,747.0,0,9,0.3904,0,Isha Yadav,32,EverGreen Agro,Bhopal,True,True,False,False,False,,0,1,train
+A-0004420,2015-11-16,150700.0,36,11.48,750600.0,62600.0,0.1713,2,RENT,small_business,745.0,0,5,0.8922,0,Priya Das,54,GreenLeaf Pharma,Pune,True,False,False,False,False,,0,0,train
+A-0004436,2015-11-17,176500.0,36,17.53,668800.0,55700.0,0.2403,0,OWN,debt_consolidation,651.0,0,10,0.8017,1,Sneha Patel,55,BrightPath Logistics,Chandigarh,True,False,False,False,False,salary_slip,1,0,train
+A-0004475,2015-11-19,400000.0,36,17.41,1338300.0,111500.0,0.2109,6,MORTGAGE,other,657.0,0,9,0.4769,0,Ananya Das,29,Nova Digital Solutions,Patna,True,False,False,False,True,,0,0,train
+A-0004472,2015-11-19,66900.0,36,14.81,420900.0,35100.0,0.2906,3,MORTGAGE,credit_card,708.0,0,10,0.0,0,Deepak Mehta,43,Nova Digital Solutions,Chandigarh,True,False,False,False,False,,0,0,train
+A-0004573,2015-11-27,92000.0,60,10.61,829000.0,69100.0,0.1887,2,RENT,medical,751.0,0,11,0.5799,0,Neha Mehta,28,Jupiter Packaging,Bhopal,True,False,False,False,False,,0,0,train
+A-0004600,2015-11-28,169900.0,36,9.65,378700.0,31600.0,0.217,2,MORTGAGE,other,721.0,0,15,0.0618,0,Divya Chopra,33,Jupiter Packaging,Nagpur,True,False,False,False,False,itr,1,0,train
+A-0004629,2015-12-01,39700.0,60,15.32,354900.0,29600.0,0.1912,6,RENT,medical,696.0,1,12,0.4408,0,Aditya Das,21,Falcon Retail Pvt Ltd,Indore,True,False,False,False,False,,0,0,train
+A-0004730,2015-12-08,151100.0,36,13.6,712300.0,59400.0,0.2465,6,RENT,medical,702.0,1,12,0.1993,0,Aarav Mehta,56,Falcon Retail Pvt Ltd,Kolkata,True,False,False,False,True,,0,0,train
+A-0004766,2015-12-11,83100.0,60,12.33,220900.0,18400.0,0.195,7,OWN,small_business,692.0,0,12,0.2521,0,Aarav Yadav,38,Apex Textiles Pvt Ltd,Bhopal,True,False,False,False,False,,0,0,train
+A-0004763,2015-12-11,400000.0,36,14.12,1308800.0,109100.0,0.1424,10,MORTGAGE,credit_card,690.0,0,15,0.4704,0,Sanjay Yadav,31,Nova Digital Solutions,Chandigarh,True,False,False,False,True,,0,0,train
+A-0004810,2015-12-14,248000.0,36,13.36,905000.0,75400.0,0.0213,8,MORTGAGE,home_improvement,706.0,1,14,0.5659,0,Neha Chopra,55,Indus Steel Traders,Kolkata,True,False,True,False,False,itr,1,1,train
+A-0004811,2015-12-14,125300.0,60,11.35,690400.0,57500.0,0.1864,3,RENT,car,753.0,0,18,0.43,0,Aarav Patel,29,Falcon Retail Pvt Ltd,Lucknow,True,True,False,False,False,,0,1,train
+A-0004836,2015-12-15,157500.0,60,7.71,323800.0,27000.0,0.082,0,OWN,debt_consolidation,796.0,1,16,0.0419,0,Kavya Mishra,48,Orion Plastics,Bhopal,False,False,False,True,False,,0,1,train
+A-0004891,2015-12-18,400000.0,36,19.25,2444900.0,203700.0,0.3012,9,RENT,small_business,627.0,0,13,0.838,1,Deepak Nair,43,Orion Plastics,Bengaluru,True,False,False,False,False,,0,0,train
+A-0004902,2015-12-19,287500.0,36,13.33,581200.0,48400.0,0.1219,5,MORTGAGE,major_purchase,682.0,1,10,0.3448,0,Deepak Iyer,53,Pinnacle Finance Services,Pune,True,False,False,False,False,itr,1,0,train
+A-0004911,2015-12-20,144700.0,36,14.19,360800.0,30100.0,0.3696,3,RENT,major_purchase,719.0,2,7,0.3118,0,Deepak Patel,44,Jupiter Packaging,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0004912,2015-12-20,171800.0,36,12.04,353200.0,29400.0,0.2472,6,MORTGAGE,other,714.0,0,16,0.3997,0,Sanjay Sharma,31,Metro Auto Parts,Ahmedabad,True,False,True,False,False,,0,1,train
+A-0004999,2015-12-27,120900.0,36,13.71,1083700.0,90300.0,0.1412,10,MORTGAGE,other,719.0,0,12,0.2068,0,Vikram Kumar,45,Jupiter Packaging,Kolkata,True,False,False,False,False,,0,0,train
+A-0005017,2015-12-29,236300.0,36,17.1,620200.0,51700.0,0.3085,3,MORTGAGE,home_improvement,673.0,1,13,0.7456,0,Rohan Singh,38,Delta Engineering Works,Mumbai,True,False,False,False,False,,0,0,train
+A-0005130,2016-01-05,400000.0,60,9.21,957700.0,79800.0,0.1649,6,OWN,major_purchase,767.0,0,16,0.5922,0,Aditya Patel,39,Horizon IT Services,Indore,True,False,False,False,False,itr,1,0,train
+A-0005195,2016-01-11,148900.0,36,13.84,484100.0,40300.0,0.4152,2,MORTGAGE,car,707.0,1,12,0.4187,0,Neha Singh,19,GreenLeaf Pharma,Nagpur,True,True,False,False,False,,0,1,train
+A-0005227,2016-01-13,208600.0,36,17.2,460200.0,38400.0,0.1489,1,RENT,debt_consolidation,683.0,1,12,0.6227,0,Riya Yadav,34,Metro Auto Parts,Hyderabad,True,False,False,False,False,,0,0,train
+A-0005320,2016-01-19,61000.0,36,17.17,403200.0,33600.0,0.2134,7,RENT,small_business,643.0,0,7,0.5888,1,Pooja Yadav,51,Horizon IT Services,Indore,True,False,False,False,False,,0,0,train
+A-0005357,2016-01-23,218000.0,36,14.77,394800.0,32900.0,0.2778,8,RENT,small_business,690.0,0,9,0.5211,0,Riya Iyer,57,Delta Engineering Works,Hyderabad,True,False,False,False,False,,0,0,train
+A-0005379,2016-01-25,136900.0,36,12.78,657100.0,54800.0,0.1588,10,RENT,home_improvement,720.0,0,12,0.366,0,Aditya Mehta,25,GreenLeaf Pharma,Chennai,True,False,False,False,False,,0,0,train
+A-0005457,2016-01-30,189900.0,36,14.85,489800.0,40800.0,0.0944,9,MORTGAGE,small_business,691.0,0,14,0.3703,0,Sunita Verma,45,Delta Engineering Works,Ranchi,True,False,False,False,False,,0,0,train
+A-0005446,2016-01-30,74200.0,36,16.22,716700.0,59700.0,0.2387,6,OWN,debt_consolidation,664.0,0,17,0.5694,1,Karan Singh,35,Kaveri Constructions,Ahmedabad,True,False,True,False,False,itr,1,1,train
+A-0005453,2016-01-30,135900.0,36,11.46,359200.0,29900.0,0.1309,0,OWN,small_business,757.0,0,12,0.6286,0,Amit Kumar,54,Cedar Foods Ltd,Lucknow,True,False,False,False,False,,0,0,train
+A-0005462,2016-01-31,308100.0,36,15.77,969600.0,80800.0,0.2933,3,RENT,credit_card,692.0,0,8,0.6986,0,Karan Mehta,30,Kaveri Constructions,Ranchi,True,False,False,False,False,itr,1,0,train
+A-0005471,2016-01-31,400000.0,60,16.29,1595800.0,133000.0,0.1283,10,RENT,other,686.0,1,11,0.6037,0,Rohan Verma,22,Horizon IT Services,Mumbai,True,False,False,False,True,,0,0,train
+A-0005481,2016-02-01,95700.0,60,15.24,441600.0,36800.0,0.3294,0,MORTGAGE,small_business,684.0,1,12,0.7092,0,Deepak Iyer,37,Kaveri Constructions,Kolkata,True,False,False,False,False,itr,1,0,train
+A-0005489,2016-02-01,338600.0,60,14.62,589300.0,49100.0,0.1965,5,RENT,small_business,706.0,0,11,0.6023,0,Divya Mehta,42,Apex Textiles Pvt Ltd,Kolkata,True,False,False,False,False,,0,0,train
+A-0005625,2016-02-11,41400.0,60,15.98,304700.0,25400.0,0.2403,6,MORTGAGE,car,640.0,0,15,0.1491,1,Aarav Iyer,35,Orion Plastics,Hyderabad,True,True,False,False,False,,0,1,train
+A-0005673,2016-02-15,75000.0,36,13.98,537700.0,44800.0,0.0,6,OWN,home_improvement,712.0,1,11,0.8767,0,Kavya Reddy,38,BrightPath Logistics,Jaipur,True,True,False,False,False,,0,1,train
+A-0005804,2016-02-25,78100.0,36,12.52,261300.0,21800.0,0.1021,5,MORTGAGE,medical,723.0,1,12,0.5631,0,Amit Kumar,45,GreenLeaf Pharma,Lucknow,True,False,False,False,False,,0,0,train
+A-0005847,2016-02-28,136900.0,36,16.89,305400.0,25400.0,0.1672,8,MORTGAGE,small_business,674.0,0,13,0.3124,0,Amit Gupta,30,Metro Auto Parts,Indore,True,True,False,False,False,,0,1,train
+A-0005850,2016-02-29,331600.0,36,12.92,776400.0,64700.0,0.2243,3,RENT,medical,729.0,0,15,0.4693,0,Isha Yadav,32,Jupiter Packaging,Bengaluru,True,False,False,False,False,,0,0,train
+A-0005877,2016-03-02,355000.0,60,14.63,765400.0,63800.0,0.1907,1,RENT,debt_consolidation,729.0,0,10,0.4819,0,Manish Yadav,37,Lotus Hospitality,Ranchi,True,True,False,False,False,,0,1,train
+A-0005881,2016-03-03,380900.0,36,15.8,724600.0,60400.0,0.0097,10,RENT,car,700.0,0,11,0.7684,0,Kavya Chopra,41,Metro Auto Parts,Chennai,True,False,False,False,False,bank_statement,1,0,train
+A-0005925,2016-03-07,357000.0,60,14.45,785800.0,65500.0,0.1009,0,OWN,other,689.0,0,10,0.7646,0,Rohan Yadav,43,Horizon IT Services,Kolkata,True,False,False,False,False,salary_slip|bank_statement,2,0,train
+A-0005956,2016-03-09,145500.0,60,13.58,555300.0,46300.0,0.1126,10,RENT,home_improvement,715.0,0,11,0.322,0,Pooja Singh,30,Indus Steel Traders,Ranchi,True,False,False,False,False,,0,0,train
+A-0006121,2016-03-22,199900.0,36,15.8,810100.0,67500.0,0.1506,1,RENT,major_purchase,686.0,0,7,0.4485,0,Arjun Gupta,47,Pinnacle Finance Services,Patna,True,False,False,False,False,itr,1,0,train
+A-0006179,2016-03-26,151900.0,36,9.88,466000.0,38800.0,0.1737,6,RENT,home_improvement,704.0,0,3,0.6727,0,Karan Joshi,21,Nova Digital Solutions,Chandigarh,True,False,True,False,False,,0,1,train
+A-0006251,2016-03-30,400000.0,36,11.57,1358000.0,113200.0,0.1245,7,MORTGAGE,debt_consolidation,734.0,0,8,0.7599,0,Neha Reddy,30,Lotus Hospitality,Jaipur,True,False,False,False,False,,0,0,train
+A-0006248,2016-03-30,331400.0,36,13.53,636900.0,53100.0,0.3449,0,RENT,home_improvement,723.0,1,11,0.3958,0,Rohan Gupta,34,Pinnacle Finance Services,Lucknow,True,False,False,False,False,,0,0,train
+A-0006269,2016-04-01,119900.0,36,17.76,751700.0,62600.0,0.2343,0,RENT,credit_card,660.0,0,11,0.6795,0,Rahul Chopra,21,Pinnacle Finance Services,Bhopal,True,False,False,False,True,bank_statement,1,0,train
+A-0006316,2016-04-05,306600.0,36,15.36,708500.0,59000.0,0.1583,6,MORTGAGE,car,671.0,0,16,0.2078,1,Sneha Iyer,41,Indus Steel Traders,Hyderabad,True,False,False,False,False,itr,1,0,train
+A-0006376,2016-04-10,128000.0,36,16.06,618600.0,51600.0,0.0569,2,OWN,other,686.0,0,10,0.7245,0,Neha Das,41,Indus Steel Traders,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0006442,2016-04-16,307500.0,36,13.9,551700.0,46000.0,0.1909,1,RENT,home_improvement,730.0,0,8,0.2346,0,Vikram Nair,57,Apex Textiles Pvt Ltd,Bhopal,True,False,False,False,False,itr,1,0,train
+A-0006576,2016-04-26,36700.0,60,14.57,193200.0,16100.0,0.2518,1,MORTGAGE,credit_card,707.0,0,15,0.2821,0,Pooja Das,49,Orion Plastics,Jaipur,True,True,False,False,False,,0,1,train
+A-0006580,2016-04-26,134200.0,36,17.69,667600.0,55600.0,0.1428,5,OWN,other,654.0,1,7,0.6161,0,Priya Singh,39,Metro Auto Parts,Mumbai,True,False,False,False,False,itr,1,0,train
+A-0006588,2016-04-27,400000.0,36,13.42,1269400.0,105800.0,0.2852,9,OWN,home_improvement,735.0,0,10,0.8156,0,Sunita Singh,40,BrightPath Logistics,Chennai,True,False,False,True,False,,0,1,train
+A-0006605,2016-04-28,71700.0,36,13.18,270900.0,22600.0,0.0084,9,OWN,debt_consolidation,766.0,0,15,0.5205,0,Karan Yadav,29,Nova Digital Solutions,Chennai,True,False,False,False,False,,0,0,train
+A-0006653,2016-05-02,234900.0,36,17.08,1013400.0,84400.0,0.0239,1,RENT,small_business,634.0,0,13,0.4613,0,Sneha Nair,33,Jupiter Packaging,Chandigarh,True,False,False,False,False,itr,1,0,train
+A-0006667,2016-05-03,42400.0,36,10.4,336500.0,28000.0,0.0,8,RENT,credit_card,733.0,0,8,0.6995,0,Kavya Nair,21,Lotus Hospitality,Mumbai,True,True,False,False,False,,0,1,train
+A-0006662,2016-05-03,305600.0,36,19.84,522900.0,43600.0,0.2801,9,RENT,small_business,615.0,0,11,0.4003,1,Amit Gupta,21,EverGreen Agro,Patna,True,False,False,False,True,,0,0,train
+A-0006778,2016-05-11,39000.0,60,13.17,192600.0,16000.0,0.1319,4,RENT,debt_consolidation,715.0,1,7,0.8623,0,Meera Mishra,37,Metro Auto Parts,Delhi,True,False,False,False,False,,0,0,train
+A-0006800,2016-05-13,28400.0,36,10.26,136200.0,11400.0,0.1214,0,RENT,credit_card,753.0,0,8,0.6884,0,Aarav Nair,36,Horizon IT Services,Delhi,True,True,False,False,False,,0,1,train
+A-0006791,2016-05-13,192000.0,60,14.42,656700.0,54700.0,0.1792,5,RENT,other,718.0,0,10,0.3971,0,Karan Yadav,29,EverGreen Agro,Mumbai,True,False,True,False,False,,0,1,train
+A-0006903,2016-05-21,336100.0,36,13.57,604400.0,50400.0,0.2457,3,OWN,medical,702.0,0,9,0.9074,0,Riya Kumar,31,Nova Digital Solutions,Indore,True,False,False,False,False,,0,0,train
+A-0006961,2016-05-26,91600.0,36,15.21,761000.0,63400.0,0.0701,0,RENT,car,696.0,0,12,0.1155,0,Aditya Joshi,36,Pinnacle Finance Services,Bengaluru,True,False,False,False,False,salary_slip,1,0,train
+A-0007012,2016-05-30,201500.0,60,15.72,620400.0,51700.0,0.3117,3,MORTGAGE,medical,666.0,0,14,0.4173,0,Vikram Joshi,41,Falcon Retail Pvt Ltd,Pune,True,False,False,False,False,,0,0,train
+A-0007029,2016-05-31,67300.0,36,12.93,252000.0,21000.0,0.2465,10,MORTGAGE,credit_card,725.0,0,16,0.4883,0,Priya Sharma,23,GreenLeaf Pharma,Ranchi,True,False,False,False,True,,0,0,train
+A-0007103,2016-06-07,118000.0,36,12.91,473200.0,39400.0,0.1366,6,MORTGAGE,major_purchase,695.0,0,13,0.5963,0,Riya Joshi,38,Delta Engineering Works,Bengaluru,True,False,False,False,False,,0,0,train
+A-0007180,2016-06-14,85800.0,36,15.11,459100.0,38300.0,0.304,2,RENT,credit_card,703.0,0,10,0.4908,0,Pooja Gupta,32,Delta Engineering Works,Patna,True,False,False,False,False,bank_statement,1,0,train
+A-0007186,2016-06-14,400000.0,36,15.91,817300.0,68100.0,0.2366,5,RENT,major_purchase,671.0,1,12,0.0872,1,Neha Reddy,25,Kaveri Constructions,Chandigarh,True,False,False,False,False,,0,0,train
+A-0007241,2016-06-18,48500.0,36,17.12,239100.0,19900.0,0.2607,8,MORTGAGE,debt_consolidation,683.0,1,15,0.4733,0,Deepak Patel,48,Orion Plastics,Mumbai,True,False,False,False,False,,0,0,train
+A-0007266,2016-06-19,371900.0,60,19.12,960900.0,80100.0,0.1307,5,OWN,home_improvement,634.0,0,10,0.3221,0,Arjun Mehta,21,BrightPath Logistics,Nagpur,True,False,False,False,False,salary_slip,1,0,train
+A-0007271,2016-06-20,69900.0,36,13.49,226100.0,18800.0,0.2573,2,MORTGAGE,car,704.0,0,9,0.4091,0,Sunita Das,37,GreenLeaf Pharma,Ranchi,True,False,False,False,False,bank_statement,1,0,train
+A-0007276,2016-06-20,216400.0,60,12.82,412800.0,34400.0,0.1398,4,RENT,other,733.0,0,14,0.6158,0,Aditya Verma,29,Nova Digital Solutions,Nagpur,True,False,False,False,False,itr,1,0,train
+A-0007297,2016-06-21,221200.0,36,13.93,525700.0,43800.0,0.2003,2,RENT,other,716.0,0,11,0.1102,0,Sunita Singh,35,Nova Digital Solutions,Delhi,True,False,True,False,False,,0,1,train
+A-0007346,2016-06-25,257500.0,36,19.21,441700.0,36800.0,0.1381,4,RENT,credit_card,656.0,0,11,0.6499,1,Priya Patel,37,Falcon Retail Pvt Ltd,Delhi,True,True,False,False,False,salary_slip|itr,2,1,train
+A-0007446,2016-07-02,76100.0,36,20.39,492600.0,41000.0,0.2685,6,RENT,debt_consolidation,645.0,0,7,0.7051,1,Karan Jha,44,Metro Auto Parts,Indore,True,False,False,False,True,itr,1,0,train
+A-0007466,2016-07-03,249800.0,60,15.93,514900.0,42900.0,0.0754,4,MORTGAGE,medical,690.0,0,8,0.0,0,Manish Mehta,40,Delta Engineering Works,Kolkata,True,False,False,False,False,,0,0,train
+A-0007542,2016-07-09,38100.0,36,16.87,246900.0,20600.0,0.3795,3,RENT,credit_card,643.0,0,12,0.6166,1,Sneha Joshi,42,Indus Steel Traders,Delhi,True,False,False,False,False,,0,0,train
+A-0007628,2016-07-15,277400.0,36,13.21,885400.0,73800.0,0.2693,10,MORTGAGE,small_business,693.0,0,12,1.021,0,Deepak Jha,21,Nova Digital Solutions,Bhopal,True,False,False,False,False,,0,0,train
+A-0007619,2016-07-15,95000.0,36,16.51,313500.0,26100.0,0.0953,6,RENT,debt_consolidation,689.0,0,8,0.3391,0,Deepak Patel,35,Falcon Retail Pvt Ltd,Lucknow,True,False,True,False,False,,0,1,train
+A-0007755,2016-07-25,400000.0,36,17.38,789100.0,65800.0,0.179,9,RENT,other,697.0,0,11,0.1195,0,Riya Chopra,21,Pinnacle Finance Services,Patna,True,False,False,False,False,,0,0,train
+A-0007756,2016-07-25,53300.0,36,12.19,363100.0,30300.0,0.1168,9,MORTGAGE,medical,726.0,0,14,0.6212,1,Aditya Reddy,40,EverGreen Agro,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0007780,2016-07-27,124800.0,36,9.14,448100.0,37300.0,0.1999,1,OWN,other,753.0,0,7,0.4813,0,Sneha Jha,30,Metro Auto Parts,Bengaluru,True,False,False,False,False,,0,0,train
+A-0007814,2016-07-29,400000.0,60,18.0,1315500.0,109600.0,0.2019,10,MORTGAGE,major_purchase,652.0,0,12,0.2196,1,Sneha Mishra,45,Jupiter Packaging,Chandigarh,True,True,False,False,False,itr,1,1,train
+A-0007906,2016-08-06,77000.0,36,17.45,444700.0,37100.0,0.2496,8,RENT,major_purchase,652.0,0,12,0.3439,1,Aarav Kumar,28,Horizon IT Services,Lucknow,False,False,False,False,False,,0,0,train
+A-0007917,2016-08-07,46900.0,36,13.69,466100.0,38800.0,0.1439,2,RENT,home_improvement,730.0,0,9,0.6973,0,Pooja Iyer,35,Metro Auto Parts,Chennai,True,True,False,False,False,salary_slip,1,1,train
+A-0007913,2016-08-07,310000.0,36,18.48,1003900.0,83700.0,0.1754,5,MORTGAGE,credit_card,654.0,0,5,0.5762,0,Deepak Jha,55,Cedar Foods Ltd,Jaipur,True,False,False,False,False,salary_slip,1,0,train
+A-0007934,2016-08-08,247000.0,36,16.49,461900.0,38500.0,0.0952,6,MORTGAGE,debt_consolidation,607.0,0,17,0.2082,0,Arjun Mehta,21,Lotus Hospitality,Ranchi,True,True,False,False,False,salary_slip,1,1,train
+A-0007968,2016-08-10,126900.0,36,17.57,374600.0,31200.0,0.1461,9,MORTGAGE,major_purchase,670.0,0,10,0.0348,0,Vikram Iyer,43,Cedar Foods Ltd,Hyderabad,True,True,False,False,False,,0,1,train
+A-0007970,2016-08-11,217200.0,36,17.3,473700.0,39500.0,0.2291,0,RENT,car,659.0,0,9,0.6729,0,Manish Das,37,Pinnacle Finance Services,Patna,True,False,False,False,False,,0,0,train
+A-0007997,2016-08-13,157400.0,36,11.68,726500.0,60500.0,0.1682,8,RENT,credit_card,772.0,0,6,0.6374,0,Aarav Sharma,37,Kaveri Constructions,Patna,True,False,True,False,True,,0,1,train
+A-0008043,2016-08-16,206500.0,36,14.92,1298700.0,108200.0,0.2703,7,RENT,major_purchase,680.0,0,10,0.662,0,Deepak Yadav,52,Nova Digital Solutions,Chandigarh,True,False,False,False,False,itr,1,0,train
+A-0008133,2016-08-23,219200.0,36,14.9,1283500.0,107000.0,0.2444,9,RENT,home_improvement,723.0,0,10,0.7345,0,Vivaan Gupta,41,Cedar Foods Ltd,Bengaluru,True,False,False,False,False,,0,0,train
+A-0008141,2016-08-23,74400.0,36,15.68,564200.0,47000.0,0.2549,0,MORTGAGE,debt_consolidation,729.0,0,14,0.6509,0,Sunita Joshi,51,Falcon Retail Pvt Ltd,Jaipur,False,False,False,False,False,,0,0,train
+A-0008230,2016-08-29,158200.0,60,17.71,329200.0,27400.0,0.1851,7,MORTGAGE,other,652.0,1,11,0.0,1,Karan Sharma,47,Falcon Retail Pvt Ltd,Lucknow,True,False,False,False,False,itr,1,0,train
+A-0008268,2016-08-31,59900.0,36,13.92,430800.0,35900.0,0.1881,6,MORTGAGE,other,697.0,0,7,0.415,0,Vikram Yadav,47,Cedar Foods Ltd,Bengaluru,True,False,False,False,False,,0,0,train
+A-0008276,2016-09-01,105100.0,36,12.72,645600.0,53800.0,0.2133,2,RENT,small_business,735.0,1,10,0.5048,0,Sanjay Singh,40,BrightPath Logistics,Chennai,True,False,False,False,False,salary_slip,1,0,train
+A-0008354,2016-09-06,126100.0,36,14.16,391500.0,32600.0,0.023,4,MORTGAGE,major_purchase,701.0,0,12,0.402,0,Kavya Patel,32,Indus Steel Traders,Hyderabad,False,False,False,False,False,itr,1,0,train
+A-0008410,2016-09-09,63500.0,36,15.85,123000.0,10200.0,0.2207,1,RENT,credit_card,687.0,1,12,0.7255,1,Sanjay Mehta,32,Kaveri Constructions,Jaipur,True,False,False,False,False,,0,0,train
+A-0008433,2016-09-10,400000.0,60,17.94,1382600.0,115200.0,0.1881,3,MORTGAGE,debt_consolidation,665.0,0,11,0.5743,0,Sneha Iyer,28,Pinnacle Finance Services,Ranchi,True,False,False,False,False,itr,1,0,train
+A-0008500,2016-09-15,239300.0,60,15.84,407500.0,34000.0,0.0958,6,MORTGAGE,car,669.0,0,6,0.3206,0,Meera Mehta,37,GreenLeaf Pharma,Jaipur,True,False,False,False,False,,0,0,train
+A-0008586,2016-09-21,39100.0,36,21.2,189600.0,15800.0,0.1305,10,OWN,major_purchase,646.0,1,16,0.6495,0,Rohan Joshi,29,Falcon Retail Pvt Ltd,Lucknow,True,True,False,False,False,salary_slip|itr,2,1,train
+A-0008622,2016-09-24,73500.0,60,12.47,501500.0,41800.0,0.0965,9,MORTGAGE,debt_consolidation,727.0,1,14,0.7604,1,Priya Patel,35,EverGreen Agro,Chennai,True,True,False,True,False,,0,2,train
+A-0008628,2016-09-25,213000.0,60,10.88,651600.0,54300.0,0.2213,1,RENT,debt_consolidation,739.0,1,7,0.4079,0,Ananya Jha,18,Pinnacle Finance Services,Bengaluru,True,True,False,False,False,,0,1,train
+A-0008653,2016-09-26,180500.0,36,14.33,580200.0,48400.0,0.3247,7,RENT,home_improvement,678.0,0,11,0.5363,0,Neha Reddy,28,Apex Textiles Pvt Ltd,Bhopal,True,False,True,False,False,,0,1,train
+A-0008668,2016-09-28,173200.0,36,14.5,527700.0,44000.0,0.0841,5,MORTGAGE,debt_consolidation,697.0,0,12,0.7272,0,Amit Kumar,24,Pinnacle Finance Services,Chennai,True,True,False,False,False,itr,1,1,train
+A-0008773,2016-10-05,119400.0,36,14.75,841100.0,70100.0,0.208,8,RENT,medical,676.0,1,5,0.3796,0,Arjun Patel,19,Apex Textiles Pvt Ltd,Patna,True,False,False,False,False,,0,0,train
+A-0008774,2016-10-06,131900.0,60,11.56,1147300.0,95600.0,0.1767,6,MORTGAGE,medical,756.0,0,15,0.4097,0,Aarav Patel,46,Jupiter Packaging,Nagpur,True,False,False,False,True,,0,0,train
+A-0008902,2016-10-15,199300.0,60,13.61,779800.0,65000.0,0.0837,4,MORTGAGE,major_purchase,700.0,0,15,0.721,0,Meera Gupta,46,Falcon Retail Pvt Ltd,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0008909,2016-10-16,72800.0,36,12.99,496100.0,41300.0,0.101,4,MORTGAGE,credit_card,733.0,0,12,0.5624,0,Sneha Patel,50,Apex Textiles Pvt Ltd,Ahmedabad,True,False,False,False,False,,0,0,train
+A-0008929,2016-10-17,101000.0,36,17.56,423900.0,35300.0,0.1694,9,MORTGAGE,other,666.0,0,17,0.8601,0,Riya Gupta,42,BrightPath Logistics,Nagpur,True,False,False,False,True,bank_statement,1,0,train
+A-0008931,2016-10-18,32300.0,36,14.65,321700.0,26800.0,0.1682,6,MORTGAGE,debt_consolidation,686.0,0,10,0.6127,0,Manish Mishra,50,GreenLeaf Pharma,Bhopal,True,False,False,False,False,,0,0,train
+A-0008941,2016-10-18,93200.0,36,18.42,391200.0,32600.0,0.1023,3,RENT,debt_consolidation,606.0,0,10,0.1282,1,Isha Nair,49,Jupiter Packaging,Jaipur,True,False,True,False,False,,0,1,train
+A-0008940,2016-10-18,322600.0,36,13.67,823400.0,68600.0,0.1749,7,RENT,other,690.0,1,7,0.2857,0,Kavya Mishra,42,Lotus Hospitality,Chandigarh,True,False,False,False,False,,0,0,train
+A-0008963,2016-10-20,94300.0,36,16.0,418200.0,34800.0,0.2695,5,MORTGAGE,home_improvement,676.0,0,9,1.0145,0,Pooja Iyer,47,Indus Steel Traders,Ahmedabad,True,True,True,False,False,,0,2,train
+A-0008989,2016-10-22,83500.0,36,15.34,219900.0,18300.0,0.1774,5,MORTGAGE,credit_card,667.0,1,8,0.427,1,Manish Yadav,50,Pinnacle Finance Services,Chandigarh,True,False,False,False,False,itr,1,0,train
+A-0009041,2016-10-26,65800.0,36,15.17,514400.0,42900.0,0.1051,4,MORTGAGE,major_purchase,687.0,0,8,0.5663,0,Sneha Patel,27,BrightPath Logistics,Indore,True,False,False,False,True,,0,0,train
+A-0009055,2016-10-27,77100.0,36,17.44,363200.0,30300.0,0.2154,8,MORTGAGE,car,663.0,0,17,0.675,1,Aditya Das,27,Jupiter Packaging,Indore,True,False,True,False,False,,0,1,train
+A-0009072,2016-10-30,400000.0,60,17.89,1087300.0,90600.0,0.3126,0,RENT,other,690.0,0,18,0.5071,0,Vikram Chopra,39,Lotus Hospitality,Chennai,True,False,False,False,False,,0,0,train
+A-0009146,2016-11-04,239000.0,36,14.44,841200.0,70100.0,0.2845,3,MORTGAGE,other,713.0,0,12,0.5523,0,Rohan Reddy,33,Orion Plastics,Kolkata,True,False,True,False,False,,0,1,train
+A-0009252,2016-11-12,232700.0,36,15.51,562000.0,46800.0,0.2175,3,RENT,small_business,669.0,0,11,0.6754,1,Karan Jha,39,Delta Engineering Works,Chennai,True,False,False,False,True,salary_slip|itr,2,0,train
+A-0009297,2016-11-15,68400.0,60,17.03,346400.0,28900.0,0.2066,4,RENT,home_improvement,654.0,0,10,0.6976,0,Rahul Sharma,38,Jupiter Packaging,Pune,True,True,False,False,False,,0,1,train
+A-0009333,2016-11-17,96000.0,36,16.1,324800.0,27100.0,0.1791,3,RENT,medical,698.0,2,12,0.174,0,Vikram Yadav,38,Horizon IT Services,Kolkata,True,False,False,False,False,itr,1,0,train
+A-0009363,2016-11-19,314700.0,36,17.88,585800.0,48800.0,0.2916,4,RENT,major_purchase,679.0,0,15,0.7431,0,Anjali Singh,31,Horizon IT Services,Mumbai,True,False,False,False,False,,0,0,train
+A-0009430,2016-11-23,360500.0,36,18.93,754200.0,62800.0,0.0434,1,RENT,medical,640.0,0,12,0.5297,0,Karan Gupta,38,Delta Engineering Works,Bengaluru,True,False,False,False,False,,0,0,train
+A-0009554,2016-12-02,77000.0,36,16.29,443300.0,36900.0,0.0906,5,RENT,medical,693.0,1,7,0.4199,0,Neha Jha,37,Horizon IT Services,Ranchi,True,False,True,False,True,,0,1,train
+A-0009656,2016-12-09,279700.0,36,15.98,666900.0,55600.0,0.257,2,RENT,credit_card,676.0,0,12,0.8213,0,Amit Kumar,40,GreenLeaf Pharma,Nagpur,True,False,False,False,False,,0,0,train
+A-0009675,2016-12-10,400000.0,60,14.26,1385900.0,115500.0,0.3389,7,RENT,medical,670.0,0,10,0.5553,0,Rohan Verma,36,Metro Auto Parts,Jaipur,True,False,True,False,False,itr,1,1,train
+A-0009667,2016-12-10,59000.0,36,12.85,228000.0,19000.0,0.0658,1,MORTGAGE,major_purchase,707.0,0,11,0.4764,0,Priya Gupta,36,EverGreen Agro,Delhi,True,True,False,False,False,,0,1,train
+A-0009711,2016-12-12,400000.0,36,10.32,1162900.0,96900.0,0.1755,0,MORTGAGE,medical,728.0,0,14,0.5431,0,Isha Joshi,39,Delta Engineering Works,Lucknow,True,False,False,False,False,,0,0,train
+A-0009742,2016-12-14,188700.0,60,12.1,394200.0,32800.0,0.2741,6,MORTGAGE,medical,693.0,1,18,0.2374,0,Karan Jha,44,BrightPath Logistics,Lucknow,True,False,False,False,False,,0,0,train
+A-0009760,2016-12-16,400000.0,36,16.3,857100.0,71400.0,0.1316,10,RENT,credit_card,668.0,0,14,0.5356,0,Isha Gupta,29,Metro Auto Parts,Bhopal,False,False,False,False,False,,0,0,train
+A-0009789,2016-12-17,120900.0,36,15.94,694100.0,57800.0,0.1589,7,RENT,car,632.0,0,12,0.8013,0,Rahul Patel,34,Cedar Foods Ltd,Pune,True,False,False,False,False,,0,0,train
+A-0009815,2016-12-19,400000.0,60,10.43,1936100.0,161300.0,0.0921,6,MORTGAGE,credit_card,739.0,0,17,0.7124,0,Aditya Gupta,33,BrightPath Logistics,Ranchi,True,True,False,False,False,salary_slip,1,1,train
+A-0009891,2016-12-24,235200.0,36,13.83,795200.0,66300.0,0.0863,3,MORTGAGE,medical,718.0,0,12,0.1912,0,Neha Patel,32,Falcon Retail Pvt Ltd,Hyderabad,True,False,False,False,False,,0,0,train
+A-0009906,2016-12-25,400000.0,60,15.53,890200.0,74200.0,0.3412,2,RENT,medical,695.0,1,18,0.1536,1,Sunita Joshi,33,Jupiter Packaging,Bhopal,True,False,False,True,False,,0,1,train
+A-0010042,2017-01-02,156700.0,60,13.39,390100.0,32500.0,0.3394,10,MORTGAGE,car,709.0,0,13,0.3756,0,Divya Mehta,51,GreenLeaf Pharma,Pune,True,False,False,False,False,,0,0,test
+A-0010040,2017-01-02,127200.0,60,13.32,237300.0,19800.0,0.1129,10,RENT,major_purchase,720.0,1,7,0.3795,0,Kavya Singh,37,Metro Auto Parts,Chandigarh,True,False,False,False,True,,0,0,test
+A-0010038,2017-01-02,83500.0,60,15.32,450400.0,37500.0,0.1245,9,MORTGAGE,car,704.0,0,5,0.6252,0,Aarav Jha,41,Indus Steel Traders,Chennai,True,False,False,False,False,,0,0,test
+A-0010048,2017-01-03,212100.0,60,13.82,500400.0,41700.0,0.0,5,RENT,major_purchase,722.0,0,14,0.4311,0,Amit Joshi,27,EverGreen Agro,Bhopal,True,True,True,False,False,,0,2,test
+A-0010044,2017-01-03,174300.0,60,20.43,829400.0,69100.0,0.3287,7,OWN,small_business,651.0,0,12,1.0206,1,Priya Yadav,30,GreenLeaf Pharma,Ahmedabad,True,False,False,False,False,,0,0,test
+A-0010089,2017-01-06,205200.0,36,12.69,921900.0,76800.0,0.21,4,MORTGAGE,credit_card,707.0,0,7,0.4706,0,Isha Verma,45,EverGreen Agro,Hyderabad,True,False,True,False,False,,0,1,test
+A-0010105,2017-01-08,100500.0,36,12.8,731600.0,61000.0,0.2233,1,RENT,home_improvement,689.0,0,8,0.2427,0,Aditya Joshi,29,Cedar Foods Ltd,Patna,True,False,False,False,False,,0,0,test
+A-0010101,2017-01-08,382400.0,36,15.53,1640600.0,136700.0,0.2932,1,MORTGAGE,car,651.0,0,9,0.6191,0,Amit Kumar,55,Nova Digital Solutions,Ahmedabad,True,True,False,False,False,,0,1,test
+A-0010116,2017-01-09,237200.0,36,16.63,411400.0,34300.0,0.1137,4,RENT,car,672.0,0,6,0.6334,0,Anjali Yadav,51,Kaveri Constructions,Ranchi,True,True,False,True,False,,0,2,test
+A-0010128,2017-01-09,242600.0,36,15.4,643500.0,53600.0,0.1734,5,RENT,debt_consolidation,735.0,0,13,0.0729,0,Sanjay Jha,46,Lotus Hospitality,Indore,True,False,True,False,False,salary_slip,1,1,test
+A-0010115,2017-01-09,164800.0,60,14.55,567800.0,47300.0,0.0521,4,RENT,home_improvement,697.0,0,10,0.3672,0,Arjun Patel,42,Nova Digital Solutions,Chennai,True,False,False,False,False,,0,0,test
+A-0010260,2017-01-18,366900.0,36,10.95,653400.0,54400.0,0.3246,6,RENT,car,743.0,0,11,0.213,0,Vivaan Singh,42,Pinnacle Finance Services,Ahmedabad,True,False,False,False,False,itr,1,0,test
+A-0010268,2017-01-19,280400.0,60,12.11,767000.0,63900.0,0.1712,7,MORTGAGE,major_purchase,710.0,0,10,0.8039,0,Priya Gupta,41,Pinnacle Finance Services,Chandigarh,True,False,False,False,True,,0,0,test
+A-0010313,2017-01-22,120400.0,60,14.95,259400.0,21600.0,0.2658,9,MORTGAGE,debt_consolidation,724.0,0,11,0.4843,1,Divya Nair,25,Apex Textiles Pvt Ltd,Bengaluru,True,False,False,False,False,,0,0,test
+A-0010320,2017-01-22,69300.0,60,15.17,340300.0,28400.0,0.1522,1,MORTGAGE,credit_card,672.0,0,8,0.4682,0,Rahul Patel,55,EverGreen Agro,Mumbai,True,True,False,False,False,,0,1,test
+A-0010330,2017-01-23,67900.0,36,15.58,377800.0,31500.0,0.0838,3,OWN,other,673.0,1,9,0.6707,0,Anjali Verma,40,GreenLeaf Pharma,Bengaluru,True,False,False,False,True,,0,0,test
+A-0010397,2017-01-27,315100.0,36,11.99,555000.0,46200.0,0.2974,10,MORTGAGE,major_purchase,755.0,0,13,0.3533,0,Meera Singh,52,Jupiter Packaging,Pune,True,False,True,False,False,,0,1,test
+A-0010448,2017-01-31,105000.0,36,14.22,244000.0,20300.0,0.091,2,RENT,small_business,662.0,0,8,0.7269,0,Priya Das,44,EverGreen Agro,Nagpur,True,False,False,False,False,salary_slip,1,0,test
+A-0010492,2017-02-03,118200.0,36,15.2,429800.0,35800.0,0.1374,7,RENT,medical,746.0,1,11,0.2919,0,Ananya Verma,43,BrightPath Logistics,Mumbai,True,False,False,False,False,itr,1,0,test
+A-0010496,2017-02-03,35000.0,36,15.09,182800.0,15200.0,0.2007,2,MORTGAGE,car,678.0,1,9,0.0,0,Sneha Kumar,44,GreenLeaf Pharma,Indore,True,True,False,False,False,itr,1,1,test
+A-0010541,2017-02-06,370500.0,60,15.95,700800.0,58400.0,0.0063,0,RENT,car,699.0,0,14,0.6533,0,Kavya Mehta,21,Pinnacle Finance Services,Jaipur,False,False,False,False,False,,0,0,test
+A-0010527,2017-02-06,400000.0,36,16.77,1540700.0,128400.0,0.2944,3,RENT,home_improvement,730.0,0,17,0.2297,0,Sanjay Mishra,41,Orion Plastics,Chennai,True,False,False,True,False,itr,1,1,test
+A-0010591,2017-02-10,259500.0,60,14.15,463100.0,38600.0,0.2252,3,RENT,home_improvement,721.0,0,8,0.1359,0,Kavya Singh,30,Kaveri Constructions,Mumbai,True,False,False,False,False,,0,0,test
+A-0010630,2017-02-13,191100.0,36,5.47,349400.0,29100.0,0.1874,8,MORTGAGE,other,803.0,2,16,0.4133,0,Rahul Verma,53,Orion Plastics,Bhopal,True,True,False,False,False,salary_slip,1,1,test
+A-0010722,2017-02-20,247300.0,36,15.09,736000.0,61300.0,0.1936,8,MORTGAGE,medical,670.0,1,8,0.8416,0,Rahul Joshi,36,BrightPath Logistics,Indore,True,True,True,False,False,itr,1,2,test
+A-0010770,2017-02-24,238900.0,60,18.39,706400.0,58900.0,0.1934,3,RENT,major_purchase,659.0,2,6,0.9737,0,Rahul Singh,35,Horizon IT Services,Ranchi,True,False,False,False,False,,0,0,test
+A-0010859,2017-03-02,33600.0,36,18.24,150400.0,12500.0,0.1613,9,MORTGAGE,debt_consolidation,661.0,1,7,0.5017,1,Amit Das,33,BrightPath Logistics,Nagpur,False,False,False,False,False,,0,0,test
+A-0010979,2017-03-10,129100.0,60,9.19,350700.0,29200.0,0.2058,5,OWN,major_purchase,774.0,0,13,0.3926,0,Priya Kumar,36,Pinnacle Finance Services,Indore,True,False,False,False,False,,0,0,test
+A-0011065,2017-03-16,232100.0,36,8.7,554100.0,46200.0,0.2832,4,MORTGAGE,major_purchase,784.0,0,12,0.6309,0,Sanjay Patel,45,Lotus Hospitality,Mumbai,True,False,False,True,False,,0,1,test
+A-0011087,2017-03-18,254100.0,36,15.1,624400.0,52000.0,0.1897,6,RENT,small_business,682.0,0,13,0.4492,0,Arjun Iyer,35,Falcon Retail Pvt Ltd,Patna,True,False,False,False,False,,0,0,test
+A-0011093,2017-03-18,94900.0,60,18.48,465500.0,38800.0,0.1047,8,RENT,debt_consolidation,624.0,0,10,0.5639,0,Arjun Mehta,28,Jupiter Packaging,Ranchi,False,False,False,False,False,,0,0,test
+A-0011085,2017-03-18,400000.0,60,17.68,1221300.0,101800.0,0.2078,7,MORTGAGE,credit_card,658.0,0,12,0.3965,0,Meera Yadav,36,Lotus Hospitality,Pune,True,False,False,False,False,,0,0,test
+A-0011099,2017-03-19,107000.0,60,11.16,288000.0,24000.0,0.0485,7,RENT,major_purchase,737.0,0,15,0.9841,1,Priya Sharma,32,Nova Digital Solutions,Bengaluru,True,False,False,True,False,itr,1,1,test
+A-0011116,2017-03-20,26700.0,36,12.41,114600.0,9600.0,0.2901,9,RENT,credit_card,703.0,1,5,0.6109,0,Pooja Iyer,49,Lotus Hospitality,Jaipur,True,False,True,False,False,,0,1,test
+A-0011130,2017-03-21,400000.0,36,17.83,1537400.0,128100.0,0.1963,6,MORTGAGE,debt_consolidation,657.0,0,13,0.1998,0,Sunita Verma,30,BrightPath Logistics,Ahmedabad,True,False,False,False,False,,0,0,test
+A-0011192,2017-03-25,309100.0,60,18.38,590100.0,49200.0,0.0719,9,MORTGAGE,debt_consolidation,637.0,0,15,0.7991,0,Karan Singh,33,Kaveri Constructions,Indore,False,True,False,False,False,,0,1,test
+A-0011327,2017-04-05,200200.0,60,12.04,1024600.0,85400.0,0.3597,3,OWN,debt_consolidation,744.0,0,6,0.5339,0,Karan Gupta,36,BrightPath Logistics,Nagpur,True,False,False,False,False,,0,0,test
+A-0011364,2017-04-08,159800.0,36,21.66,568200.0,47400.0,0.3225,7,OWN,small_business,649.0,0,4,0.8855,0,Pooja Singh,44,Apex Textiles Pvt Ltd,Jaipur,True,False,False,False,False,,0,0,test
+A-0011382,2017-04-09,156900.0,36,14.74,685000.0,57100.0,0.1389,8,RENT,other,699.0,0,10,0.3441,0,Vikram Chopra,41,Apex Textiles Pvt Ltd,Mumbai,True,True,False,False,False,,0,1,test
+A-0011402,2017-04-10,202000.0,36,19.13,555800.0,46300.0,0.1687,10,RENT,home_improvement,636.0,0,10,0.3383,0,Arjun Sharma,30,Pinnacle Finance Services,Chennai,True,False,False,False,False,itr,1,0,test
+A-0011392,2017-04-10,132100.0,36,8.24,238800.0,19900.0,0.2044,9,RENT,debt_consolidation,780.0,0,15,0.4775,0,Amit Mishra,48,Indus Steel Traders,Hyderabad,True,False,False,False,False,,0,0,test
+A-0011450,2017-04-14,38600.0,36,13.02,251400.0,21000.0,0.0,2,RENT,small_business,668.0,0,16,0.7191,0,Sunita Kumar,43,Metro Auto Parts,Bhopal,True,False,False,False,False,,0,0,test
+A-0011481,2017-04-17,85700.0,60,16.86,292600.0,24400.0,0.2063,0,MORTGAGE,small_business,669.0,0,10,0.1693,0,Sanjay Reddy,23,Orion Plastics,Jaipur,True,True,False,False,False,,0,1,test
+A-0011479,2017-04-17,192900.0,36,16.46,377000.0,31400.0,0.2686,0,OWN,small_business,686.0,1,7,0.8389,0,Riya Mehta,24,Kaveri Constructions,Bhopal,True,False,False,False,False,,0,0,test
+A-0011521,2017-04-19,175600.0,36,12.1,1337900.0,111500.0,0.1977,2,RENT,home_improvement,746.0,0,10,0.6054,0,Aditya Mehta,41,BrightPath Logistics,Ahmedabad,True,False,False,False,True,,0,0,test
+A-0011571,2017-04-23,400000.0,36,11.64,1187000.0,98900.0,0.2958,2,MORTGAGE,home_improvement,734.0,1,5,0.5714,0,Divya Iyer,22,BrightPath Logistics,Lucknow,True,True,False,False,False,,0,1,test
+A-0011567,2017-04-23,391800.0,36,16.89,947700.0,79000.0,0.1306,10,RENT,small_business,648.0,1,14,0.9984,0,Sunita Gupta,52,Lotus Hospitality,Ranchi,True,False,False,False,False,itr,1,0,test
+A-0011602,2017-04-26,49900.0,60,16.39,489600.0,40800.0,0.2465,5,MORTGAGE,other,671.0,0,14,0.0,0,Kavya Gupta,46,Metro Auto Parts,Bhopal,True,False,False,False,False,,0,0,test
+A-0011667,2017-05-01,302700.0,36,10.28,567300.0,47300.0,0.1253,5,RENT,other,744.0,0,7,0.7007,0,Deepak Nair,41,Kaveri Constructions,Mumbai,True,False,False,False,False,itr,1,0,test
+A-0011692,2017-05-02,400000.0,60,16.02,1516000.0,126300.0,0.306,3,MORTGAGE,other,680.0,1,13,0.2564,0,Isha Iyer,27,Metro Auto Parts,Mumbai,True,False,False,False,False,itr,1,0,test
+A-0011711,2017-05-04,264400.0,60,16.71,440800.0,36700.0,0.1283,2,RENT,debt_consolidation,684.0,0,11,0.432,0,Priya Yadav,44,BrightPath Logistics,Pune,True,False,False,False,False,,0,0,test
+A-0011756,2017-05-08,147700.0,36,12.07,432000.0,36000.0,0.2064,0,MORTGAGE,car,743.0,0,5,0.4977,0,Riya Jha,45,Indus Steel Traders,Pune,True,False,False,False,False,salary_slip|itr,2,0,test
+A-0011871,2017-05-17,266000.0,60,14.99,1057100.0,88100.0,0.1968,6,MORTGAGE,major_purchase,691.0,0,16,1.0427,0,Deepak Reddy,42,EverGreen Agro,Bengaluru,True,False,False,False,False,,0,0,test
+A-0011886,2017-05-18,115600.0,36,14.95,277200.0,23100.0,0.2254,6,MORTGAGE,other,671.0,1,14,0.7914,0,Ananya Sharma,40,Nova Digital Solutions,Lucknow,True,False,False,False,False,,0,0,test
+A-0011895,2017-05-18,400000.0,60,17.35,863000.0,71900.0,0.2247,7,RENT,home_improvement,679.0,1,7,0.6426,0,Riya Gupta,29,Nova Digital Solutions,Ranchi,True,False,False,False,False,,0,0,test
+A-0012076,2017-05-31,370300.0,60,12.32,1186200.0,98800.0,0.1934,3,RENT,car,683.0,0,8,0.241,0,Neha Das,25,GreenLeaf Pharma,Nagpur,True,False,False,False,False,bank_statement,1,0,test
+A-0012136,2017-06-04,192600.0,60,21.52,625700.0,52100.0,0.2404,1,OWN,other,616.0,0,9,0.9626,0,Priya Kumar,44,Jupiter Packaging,Patna,True,False,False,False,False,,0,0,test
+A-0012154,2017-06-06,275700.0,36,18.43,461900.0,38500.0,0.179,8,RENT,other,623.0,0,12,0.2612,0,Aarav Sharma,40,Nova Digital Solutions,Patna,True,False,False,False,True,,0,0,test
+A-0012156,2017-06-06,107300.0,36,16.41,486300.0,40500.0,0.1993,4,MORTGAGE,home_improvement,672.0,0,13,0.0,0,Aditya Mishra,42,Apex Textiles Pvt Ltd,Bhopal,True,True,False,False,False,itr,1,1,test
+A-0012242,2017-06-12,400000.0,36,17.68,723100.0,60300.0,0.1615,5,RENT,other,667.0,0,16,0.3752,0,Kavya Yadav,45,Horizon IT Services,Pune,True,False,False,False,False,,0,0,test
+A-0012258,2017-06-13,400000.0,36,11.21,840600.0,70000.0,0.2675,5,MORTGAGE,medical,708.0,1,12,0.933,0,Isha Chopra,28,BrightPath Logistics,Jaipur,True,False,False,False,False,,0,0,test
+A-0012297,2017-06-15,237800.0,36,14.6,536900.0,44700.0,0.235,7,OWN,small_business,689.0,0,16,0.5372,0,Kavya Sharma,30,BrightPath Logistics,Nagpur,True,False,False,True,False,itr,1,1,test
+A-0012344,2017-06-19,112400.0,60,11.77,316400.0,26400.0,0.1776,9,RENT,car,712.0,0,14,0.4693,0,Amit Reddy,35,BrightPath Logistics,Delhi,True,False,False,False,False,,0,0,test
+A-0012386,2017-06-23,400000.0,36,18.01,915100.0,76300.0,0.2152,1,OWN,major_purchase,644.0,1,12,0.4603,1,Neha Patel,40,Horizon IT Services,Lucknow,True,False,False,False,False,salary_slip|itr,2,0,test
+A-0012401,2017-06-23,58900.0,36,15.75,313300.0,26100.0,0.1709,2,RENT,other,691.0,0,10,0.3344,0,Anjali Mehta,37,EverGreen Agro,Patna,True,False,False,True,False,,0,1,test
+A-0012414,2017-06-25,306900.0,36,20.47,599200.0,49900.0,0.3268,0,RENT,car,600.0,1,9,0.19,0,Aarav Jha,46,GreenLeaf Pharma,Bhopal,True,False,False,False,False,,0,0,test
+A-0012416,2017-06-25,223500.0,36,16.21,909100.0,75800.0,0.3084,3,MORTGAGE,home_improvement,664.0,1,11,0.5922,0,Vikram Verma,39,Orion Plastics,Jaipur,True,False,False,False,False,,0,0,test
+A-0012426,2017-06-26,78600.0,36,15.77,414900.0,34600.0,0.1033,3,RENT,car,696.0,1,10,0.6144,0,Amit Joshi,54,Indus Steel Traders,Mumbai,True,False,False,False,False,,0,0,test
+A-0012462,2017-06-28,210100.0,36,12.95,406100.0,33800.0,0.1578,3,RENT,debt_consolidation,692.0,0,14,0.3103,0,Neha Iyer,21,GreenLeaf Pharma,Mumbai,True,False,False,False,False,,0,0,test
+A-0012507,2017-07-01,92600.0,36,15.4,621900.0,51800.0,0.1976,8,OWN,small_business,651.0,0,15,0.5936,1,Rohan Iyer,38,Delta Engineering Works,Indore,True,False,False,False,False,,0,0,test
+A-0012687,2017-07-14,84700.0,36,16.16,268700.0,22400.0,0.1392,5,RENT,other,654.0,1,8,0.3829,0,Karan Gupta,50,Cedar Foods Ltd,Indore,True,False,False,False,False,itr,1,0,test
+A-0012706,2017-07-16,400000.0,60,17.29,1680600.0,140000.0,0.2176,3,RENT,major_purchase,639.0,0,10,0.4962,0,Aditya Sharma,30,Indus Steel Traders,Jaipur,True,True,False,False,False,,0,1,test
+A-0012733,2017-07-18,300800.0,60,15.59,604500.0,50400.0,0.1947,5,MORTGAGE,debt_consolidation,674.0,0,13,0.579,0,Vikram Nair,40,Apex Textiles Pvt Ltd,Indore,True,False,False,False,False,,0,0,test
+A-0012762,2017-07-20,400000.0,36,11.79,1873800.0,156200.0,0.248,10,MORTGAGE,small_business,707.0,0,14,0.376,0,Neha Sharma,18,Delta Engineering Works,Chandigarh,True,False,False,False,False,salary_slip,1,0,test
+A-0012769,2017-07-21,203600.0,36,15.18,437300.0,36400.0,0.1349,8,RENT,other,690.0,1,13,0.8363,0,Rohan Joshi,46,Pinnacle Finance Services,Bengaluru,True,False,False,False,False,,0,0,test
+A-0012763,2017-07-21,36500.0,36,12.22,318700.0,26600.0,0.2581,7,MORTGAGE,major_purchase,741.0,0,8,0.5248,0,Rahul Mishra,21,Metro Auto Parts,Hyderabad,True,False,False,False,False,,0,0,test
+A-0012811,2017-07-24,72500.0,36,13.69,213000.0,17800.0,0.1324,4,MORTGAGE,small_business,690.0,0,12,0.5775,0,Divya Yadav,47,GreenLeaf Pharma,Kolkata,True,False,False,False,False,salary_slip,1,0,test
+A-0012864,2017-07-28,185300.0,36,15.74,647300.0,53900.0,0.073,5,MORTGAGE,car,733.0,0,16,0.2945,0,Rahul Verma,30,EverGreen Agro,Ranchi,True,False,False,False,False,,0,0,test
+A-0012883,2017-07-29,63400.0,36,14.21,346600.0,28900.0,0.2255,7,OWN,credit_card,680.0,1,13,0.0726,0,Anjali Iyer,40,Falcon Retail Pvt Ltd,Pune,True,False,False,False,False,,0,0,test
+A-0012916,2017-08-01,144700.0,60,20.88,426300.0,35500.0,0.0979,8,RENT,small_business,610.0,0,12,0.4036,0,Divya Iyer,51,Jupiter Packaging,Mumbai,True,False,False,False,False,salary_slip|itr,2,0,test
+A-0013028,2017-08-09,35300.0,36,13.69,212600.0,17700.0,0.298,10,MORTGAGE,car,699.0,0,13,0.8522,1,Kavya Gupta,24,Indus Steel Traders,Ranchi,True,False,False,False,False,,0,0,test
+A-0013067,2017-08-12,140000.0,60,14.8,310700.0,25900.0,0.0468,2,MORTGAGE,car,682.0,0,12,1.0116,0,Aarav Iyer,53,Lotus Hospitality,Bhopal,True,False,False,False,False,,0,0,test
+A-0013120,2017-08-17,155400.0,36,17.8,369100.0,30800.0,0.2568,6,MORTGAGE,home_improvement,672.0,0,10,0.7687,0,Rahul Gupta,34,Kaveri Constructions,Pune,True,False,False,False,False,,0,0,test
+A-0013135,2017-08-17,322800.0,36,14.12,834400.0,69500.0,0.1909,7,MORTGAGE,medical,690.0,0,12,0.8077,0,Ananya Joshi,37,Jupiter Packaging,Mumbai,True,False,False,True,True,bank_statement,1,1,test
+A-0013160,2017-08-19,143800.0,60,19.19,303800.0,25300.0,0.1671,4,MORTGAGE,home_improvement,641.0,1,7,0.9293,0,Pooja Gupta,30,EverGreen Agro,Patna,True,False,False,False,False,salary_slip|itr,2,0,test
+A-0013152,2017-08-19,57000.0,36,13.02,383900.0,32000.0,0.1477,9,OWN,home_improvement,682.0,0,16,0.1291,0,Neha Nair,31,Indus Steel Traders,Ahmedabad,True,False,False,False,False,,0,0,test
+A-0013247,2017-08-26,61200.0,36,14.98,439500.0,36600.0,0.1055,6,RENT,other,676.0,0,11,0.1588,1,Ananya Patel,42,Delta Engineering Works,Ahmedabad,True,False,True,False,False,itr,1,1,test
+A-0013254,2017-08-27,123700.0,36,12.45,298900.0,24900.0,0.2011,5,OWN,major_purchase,675.0,1,13,0.5457,0,Priya Jha,49,Apex Textiles Pvt Ltd,Hyderabad,True,False,False,False,False,,0,0,test
+A-0013307,2017-09-01,284000.0,36,8.38,805600.0,67100.0,0.2836,4,RENT,home_improvement,758.0,1,15,0.8313,0,Meera Yadav,32,EverGreen Agro,Ranchi,True,False,False,False,False,,0,0,test
+A-0013346,2017-09-04,117100.0,36,13.68,231700.0,19300.0,0.2365,7,OWN,medical,697.0,0,9,0.0769,0,Meera Singh,50,Delta Engineering Works,Bengaluru,True,True,False,False,False,,0,1,test
+A-0013473,2017-09-15,400000.0,36,10.77,1136300.0,94700.0,0.154,3,MORTGAGE,small_business,768.0,0,7,0.5176,0,Neha Jha,47,Delta Engineering Works,Bengaluru,True,True,False,False,False,bank_statement|itr,2,1,test
+A-0013504,2017-09-17,48800.0,36,14.8,436800.0,36400.0,0.0916,6,MORTGAGE,major_purchase,692.0,0,11,0.4881,0,Priya Mehta,25,Indus Steel Traders,Kolkata,True,False,False,False,False,itr,1,0,test
+A-0013535,2017-09-20,400000.0,60,15.36,1149500.0,95800.0,0.1169,4,MORTGAGE,major_purchase,727.0,0,14,0.359,0,Aarav Gupta,50,Horizon IT Services,Lucknow,True,False,False,False,False,,0,0,test
+A-0013634,2017-09-26,115900.0,36,17.85,1019800.0,85000.0,0.2924,9,RENT,car,637.0,0,8,0.4141,1,Pooja Joshi,36,Pinnacle Finance Services,Kolkata,True,True,False,False,False,,0,1,test
+A-0013652,2017-09-28,296600.0,36,19.36,594100.0,49500.0,0.1139,0,RENT,other,638.0,1,8,0.3422,0,Rohan Mishra,40,Metro Auto Parts,Delhi,True,False,False,False,False,,0,0,test
+A-0013695,2017-10-01,232200.0,36,12.21,538300.0,44900.0,0.2473,7,RENT,debt_consolidation,743.0,0,12,0.8342,0,Sneha Mehta,23,Nova Digital Solutions,Chandigarh,True,False,True,False,False,,0,1,test
+A-0013851,2017-10-14,276200.0,36,20.02,509200.0,42400.0,0.0746,7,MORTGAGE,small_business,633.0,0,8,0.515,1,Sanjay Iyer,25,EverGreen Agro,Chennai,True,False,False,False,False,itr,1,0,test
+A-0014004,2017-10-24,202700.0,36,14.56,467900.0,39000.0,0.2312,10,MORTGAGE,other,674.0,0,16,0.6437,0,Kavya Jha,36,Indus Steel Traders,Delhi,False,False,False,False,False,,0,0,test
+A-0014019,2017-10-25,73100.0,36,12.52,536700.0,44700.0,0.1748,0,MORTGAGE,debt_consolidation,699.0,0,11,0.6491,0,Ananya Nair,47,Metro Auto Parts,Kolkata,True,False,False,False,False,,0,0,test
+A-0014032,2017-10-26,94100.0,36,13.8,642800.0,53600.0,0.1694,4,RENT,home_improvement,713.0,1,13,0.6285,0,Vivaan Reddy,37,Nova Digital Solutions,Ranchi,True,True,True,False,False,,0,2,test
+A-0014039,2017-10-27,123900.0,60,13.65,301500.0,25100.0,0.1438,9,MORTGAGE,major_purchase,736.0,1,14,0.5442,0,Divya Das,32,Kaveri Constructions,Chennai,True,True,False,False,False,,0,1,test
+A-0014044,2017-10-27,54100.0,60,13.24,287400.0,24000.0,0.1387,2,MORTGAGE,home_improvement,735.0,0,12,0.7061,0,Sanjay Mehta,31,Nova Digital Solutions,Bhopal,False,True,False,False,False,,0,1,test
+A-0014076,2017-10-29,95800.0,36,18.15,342200.0,28500.0,0.0968,1,RENT,car,666.0,1,10,0.4912,0,Aditya Patel,37,Lotus Hospitality,Lucknow,True,False,False,False,False,,0,0,test
+A-0014131,2017-11-02,134400.0,36,13.57,522600.0,43600.0,0.1751,9,MORTGAGE,other,720.0,1,10,0.8376,0,Karan Jha,23,Kaveri Constructions,Chandigarh,True,False,False,False,False,itr,1,0,test
+A-0014122,2017-11-02,33700.0,36,14.66,154800.0,12900.0,0.1104,2,MORTGAGE,major_purchase,674.0,0,7,0.306,0,Manish Verma,53,Indus Steel Traders,Patna,True,False,False,False,False,itr,1,0,test
+A-0014141,2017-11-03,400000.0,36,13.96,870900.0,72600.0,0.1457,9,RENT,major_purchase,705.0,1,6,0.5034,0,Aditya Verma,25,Lotus Hospitality,Nagpur,True,False,False,False,False,,0,0,test
+A-0014165,2017-11-05,78300.0,36,15.15,428600.0,35700.0,0.2211,5,MORTGAGE,home_improvement,700.0,1,17,0.8893,0,Deepak Yadav,39,BrightPath Logistics,Jaipur,True,False,False,False,False,salary_slip,1,0,test
+A-0014201,2017-11-07,400000.0,36,11.51,1612600.0,134400.0,0.1038,8,RENT,other,758.0,0,11,0.3223,0,Amit Mishra,37,EverGreen Agro,Bhopal,True,False,False,False,False,,0,0,test
+A-0014284,2017-11-13,301200.0,60,17.03,575900.0,48000.0,0.1222,6,RENT,major_purchase,660.0,0,11,0.3275,0,Sneha Jha,33,Kaveri Constructions,Indore,True,False,False,False,False,,0,0,test
+A-0014338,2017-11-16,380700.0,36,11.89,1022100.0,85200.0,0.2623,9,RENT,major_purchase,741.0,0,8,0.399,0,Divya Gupta,34,Horizon IT Services,Pune,True,False,False,False,False,,0,0,test
+A-0014382,2017-11-19,281800.0,60,17.03,1020600.0,85000.0,0.0619,1,MORTGAGE,car,671.0,0,6,0.0,0,Karan Verma,21,EverGreen Agro,Pune,True,False,False,False,False,,0,0,test
+A-0014448,2017-11-24,161000.0,60,13.66,338100.0,28200.0,0.3212,4,RENT,medical,718.0,0,14,0.4378,0,Ananya Joshi,29,Metro Auto Parts,Ranchi,True,True,True,False,False,,0,2,test
+A-0014472,2017-11-26,164400.0,36,13.54,442000.0,36800.0,0.1938,6,RENT,small_business,701.0,2,10,0.3802,0,Amit Reddy,31,BrightPath Logistics,Patna,True,False,False,False,False,,0,0,test
+A-0014473,2017-11-26,60900.0,36,15.87,331400.0,27600.0,0.1324,5,RENT,medical,680.0,0,12,0.4036,0,Priya Das,39,BrightPath Logistics,Pune,True,False,False,False,False,,0,0,test
+A-0014519,2017-11-30,400000.0,36,14.72,1516000.0,126300.0,0.3201,2,RENT,major_purchase,726.0,0,8,0.5696,0,Aditya Chopra,45,GreenLeaf Pharma,Bhopal,True,False,True,False,False,,0,1,test
+A-0014518,2017-11-30,315800.0,36,15.99,772600.0,64400.0,0.099,3,RENT,car,660.0,0,13,0.7292,0,Amit Joshi,28,Horizon IT Services,Chandigarh,True,True,False,False,True,itr,1,1,test
+A-0014513,2017-11-30,400000.0,36,10.19,1281900.0,106800.0,0.29,3,RENT,small_business,715.0,0,10,0.4671,0,Priya Chopra,33,Falcon Retail Pvt Ltd,Chennai,True,False,False,False,False,,0,0,test
+A-0014514,2017-11-30,224900.0,36,17.22,629800.0,52500.0,0.1416,5,RENT,credit_card,680.0,0,8,0.5785,0,Vivaan Mehta,49,EverGreen Agro,Kolkata,True,True,False,False,False,,0,1,test
+A-0014543,2017-12-02,28800.0,36,18.56,199900.0,16700.0,0.2009,4,MORTGAGE,debt_consolidation,653.0,0,20,0.5473,0,Manish Das,49,Kaveri Constructions,Hyderabad,True,False,False,False,False,itr,1,0,test
+A-0014627,2017-12-09,72600.0,36,16.3,513400.0,42800.0,0.1895,1,MORTGAGE,car,674.0,0,15,0.8029,0,Kavya Kumar,39,Delta Engineering Works,Pune,True,False,False,False,False,,0,0,test
+A-0014648,2017-12-10,184100.0,60,10.74,526000.0,43800.0,0.0446,3,RENT,debt_consolidation,732.0,0,13,0.5619,0,Pooja Sharma,39,Cedar Foods Ltd,Patna,True,False,False,False,False,,0,0,test
+A-0014680,2017-12-13,148300.0,36,13.81,565100.0,47100.0,0.0699,7,RENT,medical,684.0,0,9,0.5265,0,Amit Iyer,27,Delta Engineering Works,Hyderabad,True,False,False,False,False,,0,0,test
+A-0014717,2017-12-15,259600.0,36,13.0,774600.0,64600.0,0.1342,1,MORTGAGE,medical,713.0,0,8,0.8932,0,Aditya Nair,33,Cedar Foods Ltd,Lucknow,True,False,False,False,False,,0,0,test
+A-0014851,2017-12-26,274100.0,60,18.38,524900.0,43700.0,0.2635,6,MORTGAGE,car,692.0,0,11,0.1224,0,Vivaan Nair,55,Orion Plastics,Chennai,True,True,False,False,False,itr,1,1,test
+A-0014879,2017-12-27,126200.0,36,13.06,423600.0,35300.0,0.1293,1,RENT,medical,702.0,0,9,0.4901,0,Neha Gupta,50,Pinnacle Finance Services,Ranchi,True,False,False,False,False,,0,0,test
+A-0014907,2017-12-29,18200.0,60,15.01,129500.0,10800.0,0.2097,10,MORTGAGE,home_improvement,697.0,0,9,0.6731,0,Meera Yadav,21,Indus Steel Traders,Hyderabad,True,False,False,False,False,,0,0,test
+A-0014905,2017-12-29,187200.0,36,16.9,319200.0,26600.0,0.1209,1,RENT,car,663.0,1,11,0.6832,0,Aditya Joshi,38,EverGreen Agro,Chennai,True,False,False,False,False,,0,0,test
+A-0014931,2017-12-31,131600.0,36,11.94,604600.0,50400.0,0.1369,1,OWN,medical,746.0,0,10,0.5525,0,Sanjay Iyer,22,Apex Textiles Pvt Ltd,Kolkata,True,False,False,False,False,,0,0,test
+A-0014943,2018-01-02,92200.0,36,14.6,353500.0,29500.0,0.2138,9,RENT,small_business,699.0,0,9,0.8317,0,Neha Joshi,40,Cedar Foods Ltd,Indore,False,False,False,False,False,itr,1,0,test
+A-0014972,2018-01-04,67300.0,60,15.48,161300.0,13400.0,0.0031,4,RENT,other,679.0,1,9,0.5455,1,Deepak Chopra,32,Horizon IT Services,Hyderabad,True,False,False,False,False,,0,0,test
+A-0015020,2018-01-07,98300.0,36,18.44,246400.0,20500.0,0.2747,2,OWN,major_purchase,638.0,0,18,0.2813,0,Anjali Mehta,52,Delta Engineering Works,Chennai,True,False,False,True,False,,0,1,test
+A-0015091,2018-01-12,202800.0,36,15.72,735600.0,61300.0,0.206,0,RENT,small_business,697.0,0,9,0.6347,0,Manish Patel,39,Pinnacle Finance Services,Chennai,True,False,False,False,False,,0,0,test
+A-0015168,2018-01-18,368100.0,36,15.6,686900.0,57200.0,0.1974,5,MORTGAGE,car,720.0,0,8,0.4831,0,Aarav Singh,52,Horizon IT Services,Lucknow,True,False,False,False,False,,0,0,test
+A-0015164,2018-01-18,37600.0,36,13.59,169600.0,14100.0,0.3241,10,MORTGAGE,credit_card,713.0,0,9,0.4585,0,Anjali Singh,18,BrightPath Logistics,Mumbai,True,False,False,False,False,,0,0,test
+A-0015202,2018-01-22,231100.0,36,14.17,1033700.0,86100.0,0.1943,1,RENT,small_business,726.0,0,9,1.2,0,Kavya Sharma,49,Nova Digital Solutions,Pune,True,False,False,False,False,,0,0,test
+A-0015215,2018-01-23,400000.0,36,16.03,967600.0,80600.0,0.2576,0,MORTGAGE,car,684.0,0,11,0.7601,0,Riya Sharma,50,BrightPath Logistics,Kolkata,True,False,False,False,False,,0,0,test
+A-0015318,2018-01-31,143100.0,36,14.44,455300.0,37900.0,0.2147,7,RENT,small_business,731.0,1,7,0.591,0,Rohan Yadav,43,Cedar Foods Ltd,Bhopal,True,True,False,False,False,,0,1,test
+A-0015367,2018-02-03,139000.0,36,14.19,778500.0,64900.0,0.1323,10,MORTGAGE,other,712.0,0,14,0.4554,0,Ananya Chopra,35,Apex Textiles Pvt Ltd,Patna,True,False,False,False,False,salary_slip,1,0,test
+A-0015391,2018-02-05,279600.0,36,17.6,651000.0,54200.0,0.2163,5,RENT,medical,674.0,0,12,0.5624,0,Anjali Iyer,35,EverGreen Agro,Lucknow,True,False,False,False,True,,0,0,test
+A-0015468,2018-02-11,400000.0,36,14.07,1048100.0,87300.0,0.1355,7,RENT,debt_consolidation,698.0,2,24,1.2,0,Anjali Nair,54,Indus Steel Traders,Chennai,True,False,False,False,False,itr,1,0,test
+A-0015513,2018-02-14,138600.0,36,11.45,728200.0,60700.0,0.1639,4,MORTGAGE,other,727.0,0,11,0.3126,0,Pooja Joshi,18,Falcon Retail Pvt Ltd,Indore,True,True,True,False,False,,0,2,test
+A-0015598,2018-02-20,157800.0,36,15.73,545100.0,45400.0,0.3743,8,OWN,small_business,700.0,0,9,0.8758,0,Arjun Joshi,41,Horizon IT Services,Pune,True,False,False,False,False,,0,0,test
+A-0015610,2018-02-21,177300.0,36,11.51,470800.0,39200.0,0.1968,8,MORTGAGE,small_business,737.0,0,14,0.3984,0,Pooja Chopra,31,Metro Auto Parts,Lucknow,True,False,False,False,False,,0,0,test
+A-0015666,2018-02-25,280700.0,60,14.11,913600.0,76100.0,0.232,5,MORTGAGE,debt_consolidation,714.0,0,14,0.3638,0,Kavya Yadav,33,BrightPath Logistics,Lucknow,True,False,False,False,False,,0,0,test
+A-0015742,2018-03-03,66100.0,36,15.05,635300.0,52900.0,0.3168,2,RENT,major_purchase,723.0,0,14,0.4673,0,Sunita Mehta,38,GreenLeaf Pharma,Ahmedabad,True,False,False,False,False,,0,0,test
+A-0015849,2018-03-10,377000.0,36,11.92,655300.0,54600.0,0.2867,1,RENT,major_purchase,738.0,0,12,0.1399,0,Neha Iyer,43,EverGreen Agro,Chennai,True,False,False,True,False,,0,1,test
+A-0015846,2018-03-10,203300.0,60,14.95,601700.0,50100.0,0.0055,4,RENT,small_business,689.0,0,14,0.0887,0,Neha Reddy,32,Apex Textiles Pvt Ltd,Hyderabad,True,False,False,True,False,,0,1,test
+A-0015852,2018-03-10,398600.0,60,23.54,772100.0,64300.0,0.1891,0,RENT,debt_consolidation,600.0,0,13,0.3797,0,Aarav Chopra,28,BrightPath Logistics,Patna,True,False,False,False,True,,0,0,test
+A-0015871,2018-03-11,70100.0,36,17.44,688100.0,57300.0,0.1962,4,OWN,car,683.0,0,11,0.343,0,Arjun Nair,43,Horizon IT Services,Chandigarh,True,False,False,False,False,itr,1,0,test
+A-0016014,2018-03-21,128100.0,60,14.64,501700.0,41800.0,0.1878,7,MORTGAGE,major_purchase,676.0,0,14,0.1871,0,Vikram Patel,34,BrightPath Logistics,Nagpur,True,False,False,False,False,itr,1,0,test
+A-0016046,2018-03-23,400000.0,36,12.5,1483000.0,123600.0,0.0798,5,RENT,credit_card,720.0,1,10,0.2759,0,Sanjay Sharma,53,Metro Auto Parts,Mumbai,True,True,False,False,False,salary_slip,1,1,test
+A-0016067,2018-03-24,209600.0,36,11.6,371300.0,30900.0,0.302,9,MORTGAGE,major_purchase,707.0,1,10,0.4693,0,Sanjay Singh,29,Jupiter Packaging,Bhopal,True,False,False,False,False,salary_slip,1,0,test
+A-0016200,2018-04-03,228600.0,60,13.07,659000.0,54900.0,0.2041,0,RENT,debt_consolidation,719.0,0,15,0.646,0,Riya Gupta,35,Kaveri Constructions,Kolkata,True,False,False,False,False,bank_statement,1,0,test
+A-0016258,2018-04-08,192800.0,36,15.47,458900.0,38200.0,0.3222,0,RENT,medical,671.0,0,6,0.0,0,Rohan Sharma,48,Jupiter Packaging,Lucknow,True,False,False,False,False,,0,0,test
+A-0016298,2018-04-11,165300.0,36,15.63,1087800.0,90600.0,0.1578,7,OWN,small_business,701.0,0,9,1.1212,0,Aarav Singh,31,Lotus Hospitality,Hyderabad,True,False,False,False,False,,0,0,test
+A-0016330,2018-04-13,235300.0,36,16.26,527300.0,43900.0,0.0473,2,MORTGAGE,medical,659.0,0,8,0.4788,0,Manish Nair,55,Metro Auto Parts,Hyderabad,True,False,False,False,False,salary_slip|itr,2,0,test
+A-0016460,2018-04-23,84700.0,36,17.2,581200.0,48400.0,0.1223,6,RENT,other,682.0,0,13,0.0559,0,Sanjay Mishra,40,Apex Textiles Pvt Ltd,Jaipur,True,False,False,False,False,,0,0,test
+A-0016462,2018-04-23,282700.0,36,12.52,485200.0,40400.0,0.0,10,RENT,other,686.0,0,7,1.0277,0,Karan Yadav,46,Delta Engineering Works,Jaipur,True,False,False,False,False,itr,1,0,test
+A-0016484,2018-04-24,90600.0,60,14.4,208300.0,17400.0,0.2775,5,MORTGAGE,small_business,719.0,0,7,0.7638,0,Sneha Verma,37,Apex Textiles Pvt Ltd,Chandigarh,True,False,False,False,False,,0,0,test
+A-0016593,2018-05-02,124100.0,36,14.5,240400.0,20000.0,0.1259,3,RENT,car,684.0,1,7,0.8181,0,Pooja Iyer,28,Delta Engineering Works,Kolkata,True,False,True,False,False,,0,1,test
+A-0016598,2018-05-03,216200.0,60,14.93,471600.0,39300.0,0.1975,4,RENT,car,681.0,0,13,0.8122,0,Sunita Patel,41,EverGreen Agro,Lucknow,True,False,False,False,False,bank_statement,1,0,test
+A-0016620,2018-05-04,163500.0,60,17.58,1346000.0,112200.0,0.1205,7,RENT,medical,676.0,1,9,0.5877,0,Rahul Gupta,41,Orion Plastics,Ranchi,True,False,False,False,False,,0,0,test
+A-0016646,2018-05-06,400000.0,36,11.3,1193900.0,99500.0,0.1193,4,RENT,car,734.0,0,18,0.5851,0,Kavya Das,53,Apex Textiles Pvt Ltd,Chandigarh,True,False,False,False,False,,0,0,test
+A-0016716,2018-05-11,400000.0,36,13.53,1066100.0,88800.0,0.2055,9,RENT,home_improvement,726.0,0,13,0.0807,0,Sunita Chopra,32,Metro Auto Parts,Patna,True,False,False,False,False,,0,0,test
+A-0016738,2018-05-12,65000.0,36,15.32,152300.0,12700.0,0.2708,0,MORTGAGE,other,725.0,0,9,0.4052,0,Vikram Singh,31,Nova Digital Solutions,Indore,True,False,True,False,False,,0,1,test
+A-0016743,2018-05-13,149300.0,36,15.27,320000.0,26700.0,0.095,6,RENT,car,672.0,0,14,0.4898,0,Rohan Jha,28,Horizon IT Services,Delhi,True,True,True,True,False,,0,3,test
+A-0016771,2018-05-14,266100.0,60,13.13,760500.0,63400.0,0.1403,1,RENT,home_improvement,709.0,1,10,0.4732,0,Sneha Mehta,31,Apex Textiles Pvt Ltd,Jaipur,True,False,True,False,False,,0,1,test
+A-0016806,2018-05-17,265700.0,60,11.45,872900.0,72700.0,0.1608,0,MORTGAGE,medical,740.0,0,8,0.4125,0,Karan Mehta,20,Apex Textiles Pvt Ltd,Lucknow,True,False,False,False,False,bank_statement,1,0,test
+A-0016826,2018-05-18,93000.0,36,17.31,403000.0,33600.0,0.2524,9,OWN,major_purchase,665.0,0,10,0.3719,0,Riya Kumar,31,Horizon IT Services,Bhopal,True,False,False,False,False,,0,0,test
+A-0016893,2018-05-22,148700.0,36,16.37,395000.0,32900.0,0.219,1,RENT,debt_consolidation,691.0,1,13,0.7575,0,Priya Kumar,34,Indus Steel Traders,Ranchi,True,False,False,False,False,,0,0,test
+A-0016892,2018-05-22,135900.0,60,17.03,542900.0,45200.0,0.2655,7,MORTGAGE,credit_card,664.0,2,14,0.643,0,Arjun Mehta,39,Jupiter Packaging,Patna,True,False,False,False,False,,0,0,test
+A-0016886,2018-05-22,258800.0,36,15.09,723600.0,60300.0,0.201,5,RENT,other,722.0,0,10,0.639,0,Vivaan Mishra,46,Horizon IT Services,Ahmedabad,True,False,False,False,False,,0,0,test
+A-0016928,2018-05-25,400000.0,36,8.98,1592600.0,132700.0,0.1288,9,MORTGAGE,debt_consolidation,716.0,1,9,0.5233,0,Aditya Patel,45,EverGreen Agro,Jaipur,True,False,False,False,False,,0,0,test
+A-0016957,2018-05-28,213900.0,36,15.6,616500.0,51400.0,0.2947,4,MORTGAGE,other,647.0,1,16,0.3344,1,Sunita Gupta,18,Cedar Foods Ltd,Indore,True,False,False,False,False,,0,0,test
+A-0017020,2018-06-01,400000.0,36,11.93,757000.0,63100.0,0.2622,2,MORTGAGE,debt_consolidation,715.0,1,5,0.3683,0,Aarav Chopra,36,Metro Auto Parts,Mumbai,True,False,False,False,False,salary_slip,1,0,test
+A-0017118,2018-06-07,88300.0,36,11.99,642800.0,53600.0,0.1002,10,RENT,credit_card,731.0,0,5,0.5621,0,Pooja Kumar,22,Indus Steel Traders,Mumbai,True,True,False,False,False,,0,1,test
+A-0017177,2018-06-11,128600.0,36,14.62,365200.0,30400.0,0.2233,0,RENT,home_improvement,686.0,0,10,0.4154,0,Anjali Chopra,34,Apex Textiles Pvt Ltd,Lucknow,True,False,False,False,False,,0,0,test
+A-0017229,2018-06-14,204400.0,36,15.79,734300.0,61200.0,0.1504,5,RENT,credit_card,650.0,0,17,0.6514,1,Pooja Singh,25,Pinnacle Finance Services,Bengaluru,True,False,False,False,False,,0,0,test
+A-0017233,2018-06-15,253200.0,36,11.73,595900.0,49700.0,0.2028,6,RENT,car,761.0,2,7,0.6143,0,Isha Iyer,44,Orion Plastics,Chandigarh,True,False,False,False,False,,0,0,test
+A-0017231,2018-06-15,170500.0,60,13.15,337400.0,28100.0,0.2244,9,MORTGAGE,debt_consolidation,721.0,0,13,0.5586,0,Rohan Mehta,38,EverGreen Agro,Jaipur,True,False,False,False,False,,0,0,test
+A-0017267,2018-06-18,400000.0,36,17.3,1049900.0,87500.0,0.1419,6,RENT,other,669.0,0,11,0.4057,0,Riya Reddy,47,Delta Engineering Works,Ranchi,True,False,False,False,False,,0,0,test
+A-0017266,2018-06-18,89500.0,60,8.21,461100.0,38400.0,0.2094,2,MORTGAGE,major_purchase,768.0,0,12,0.1185,0,Riya Patel,42,Apex Textiles Pvt Ltd,Chennai,True,False,False,False,False,,0,0,test
+A-0017355,2018-06-24,400000.0,36,10.14,1118900.0,93200.0,0.0871,7,MORTGAGE,home_improvement,756.0,1,15,0.4504,0,Kavya Iyer,21,Horizon IT Services,Bengaluru,True,False,False,False,False,,0,0,test
+A-0017363,2018-06-25,252100.0,36,17.63,503100.0,41900.0,0.1805,9,RENT,credit_card,675.0,1,15,0.5081,0,Arjun Iyer,36,Lotus Hospitality,Chennai,True,False,False,False,False,,0,0,test
+A-0017364,2018-06-25,162000.0,36,12.11,360500.0,30000.0,0.2167,10,RENT,other,744.0,0,11,0.4788,0,Sneha Nair,47,EverGreen Agro,Chandigarh,True,False,True,False,False,,0,1,test
+A-0017378,2018-06-26,338100.0,60,21.37,741200.0,61800.0,0.1814,7,RENT,home_improvement,625.0,0,13,0.4604,1,Aarav Joshi,34,Delta Engineering Works,Hyderabad,True,False,False,False,False,,0,0,test
+A-0017410,2018-06-28,84100.0,36,13.1,168500.0,14000.0,0.1591,1,MORTGAGE,debt_consolidation,716.0,0,12,0.6396,0,Sneha Mishra,42,Apex Textiles Pvt Ltd,Ahmedabad,True,True,False,False,False,salary_slip,1,1,test
+A-0017423,2018-06-29,110000.0,60,15.62,276400.0,23000.0,0.2595,9,MORTGAGE,debt_consolidation,684.0,0,12,0.2635,1,Meera Mehta,35,Kaveri Constructions,Jaipur,True,True,True,False,False,,0,2,test
+A-0017432,2018-06-30,203800.0,60,12.22,477400.0,39800.0,0.0963,5,MORTGAGE,medical,758.0,0,18,0.5015,0,Rahul Sharma,25,Cedar Foods Ltd,Chennai,True,False,False,False,True,itr,1,0,test
+A-0017461,2018-07-02,69000.0,36,14.59,222400.0,18500.0,0.3234,2,OWN,major_purchase,684.0,1,7,0.572,1,Manish Verma,21,Nova Digital Solutions,Ranchi,True,False,False,False,False,,0,0,test
+A-0017475,2018-07-03,38200.0,36,13.88,276200.0,23000.0,0.1296,1,RENT,small_business,682.0,0,10,0.83,0,Neha Nair,34,Pinnacle Finance Services,Patna,True,False,False,False,False,,0,0,test
+A-0017565,2018-07-11,252700.0,60,10.57,493700.0,41100.0,0.1988,2,MORTGAGE,home_improvement,748.0,0,14,0.7052,0,Aarav Yadav,31,EverGreen Agro,Hyderabad,True,False,False,False,True,itr,1,0,test
+A-0017587,2018-07-12,205000.0,36,12.95,442100.0,36800.0,0.2294,10,RENT,small_business,757.0,1,10,0.5509,0,Karan Jha,34,Jupiter Packaging,Mumbai,True,False,False,False,False,,0,0,test
+A-0017669,2018-07-17,270500.0,60,13.69,537200.0,44800.0,0.2111,0,RENT,home_improvement,725.0,2,10,0.6058,0,Aarav Singh,36,BrightPath Logistics,Bhopal,True,False,False,False,False,itr,1,0,test
+A-0017713,2018-07-20,65600.0,60,9.89,310700.0,25900.0,0.285,2,RENT,major_purchase,777.0,0,9,0.71,0,Amit Gupta,21,Kaveri Constructions,Chennai,True,False,True,False,False,itr,1,1,test
+A-0017781,2018-07-25,154800.0,36,19.36,951000.0,79200.0,0.1479,4,RENT,home_improvement,648.0,0,13,0.3211,1,Manish Gupta,24,Pinnacle Finance Services,Lucknow,True,True,False,False,False,itr,1,1,test
+A-0017790,2018-07-26,257600.0,36,15.17,479300.0,39900.0,0.0814,2,MORTGAGE,major_purchase,665.0,0,5,0.2753,0,Neha Verma,45,Orion Plastics,Jaipur,True,False,False,False,False,,0,0,test
+A-0017819,2018-07-29,104300.0,36,13.18,360400.0,30000.0,0.1308,10,RENT,debt_consolidation,744.0,0,8,0.0824,0,Ananya Mishra,57,Horizon IT Services,Mumbai,True,False,False,False,False,,0,0,test
+A-0017834,2018-07-30,400000.0,60,18.92,833800.0,69500.0,0.2051,0,MORTGAGE,other,648.0,0,11,0.2329,0,Pooja Patel,41,Indus Steel Traders,Delhi,True,False,False,False,False,,0,0,test
+A-0017844,2018-07-31,57100.0,36,14.96,329300.0,27400.0,0.0982,6,RENT,car,698.0,0,10,0.0503,0,Riya Iyer,38,Lotus Hospitality,Mumbai,True,False,False,False,False,,0,0,test
+A-0017893,2018-08-04,337100.0,36,18.37,1256600.0,104700.0,0.0904,7,MORTGAGE,credit_card,656.0,1,13,0.3686,0,Amit Verma,25,Jupiter Packaging,Lucknow,True,True,False,True,False,,0,2,test
+A-0017902,2018-08-04,106400.0,36,15.81,314900.0,26200.0,0.0061,4,MORTGAGE,major_purchase,659.0,0,15,0.8873,0,Meera Kumar,45,Indus Steel Traders,Delhi,True,False,False,False,False,salary_slip,1,0,test
+A-0017916,2018-08-05,400000.0,36,17.72,954500.0,79500.0,0.2386,4,RENT,credit_card,680.0,1,9,0.2499,0,Vikram Sharma,32,Cedar Foods Ltd,Jaipur,True,False,False,False,False,,0,0,test
+A-0017966,2018-08-08,87600.0,36,13.94,369700.0,30800.0,0.1207,1,RENT,credit_card,713.0,0,16,0.2598,0,Manish Chopra,54,Pinnacle Finance Services,Jaipur,True,False,False,False,False,itr,1,0,test
+A-0018010,2018-08-11,91900.0,36,12.76,238800.0,19900.0,0.2106,3,MORTGAGE,medical,743.0,0,8,0.1318,0,Rahul Verma,44,Kaveri Constructions,Ranchi,True,False,False,False,False,bank_statement,1,0,test
+A-0018006,2018-08-11,279700.0,60,16.3,513600.0,42800.0,0.0954,8,RENT,medical,684.0,0,13,0.0038,0,Amit Verma,31,EverGreen Agro,Chandigarh,True,True,False,False,False,,0,1,test
+A-0018030,2018-08-12,165000.0,60,15.49,478500.0,39900.0,0.1638,1,MORTGAGE,debt_consolidation,724.0,0,8,0.4927,0,Aditya Singh,45,Pinnacle Finance Services,Bhopal,True,True,False,False,False,,0,1,test
+A-0018032,2018-08-12,164500.0,60,14.37,419100.0,34900.0,0.3441,4,MORTGAGE,other,662.0,0,14,0.4415,1,Sanjay Verma,30,BrightPath Logistics,Delhi,True,False,False,False,False,,0,0,test
+A-0018055,2018-08-13,184900.0,36,14.56,975900.0,81300.0,0.3618,7,OWN,car,690.0,1,9,0.6653,0,Vivaan Joshi,39,Cedar Foods Ltd,Bhopal,True,True,False,False,False,,0,1,test
+A-0018042,2018-08-13,199400.0,36,17.91,425500.0,35500.0,0.0872,2,RENT,other,640.0,0,15,0.2973,0,Manish Chopra,35,Apex Textiles Pvt Ltd,Pune,True,False,False,False,False,bank_statement,1,0,test
+A-0018060,2018-08-14,123400.0,36,18.98,737600.0,61500.0,0.2145,9,OWN,major_purchase,620.0,1,13,0.255,1,Karan Das,30,Apex Textiles Pvt Ltd,Bhopal,True,False,True,False,False,itr,1,1,test
+A-0018112,2018-08-17,119100.0,60,15.71,476000.0,39700.0,0.2664,1,RENT,home_improvement,692.0,0,15,0.5221,0,Priya Iyer,45,Falcon Retail Pvt Ltd,Nagpur,True,False,False,False,False,itr,1,0,test
+A-0018108,2018-08-17,97300.0,36,12.78,623300.0,51900.0,0.2176,4,OWN,small_business,716.0,2,16,0.7998,0,Amit Nair,37,Orion Plastics,Ahmedabad,True,False,False,False,False,,0,0,test
+A-0018190,2018-08-22,400000.0,36,16.96,824400.0,68700.0,0.2524,6,RENT,debt_consolidation,661.0,0,8,0.3535,1,Meera Jha,59,Apex Textiles Pvt Ltd,Hyderabad,True,False,False,False,False,,0,0,test
+A-0018258,2018-08-26,327700.0,60,13.42,563400.0,47000.0,0.1886,1,MORTGAGE,home_improvement,726.0,0,8,0.397,0,Pooja Gupta,44,GreenLeaf Pharma,Chennai,True,True,False,False,False,,0,1,test
+A-0018264,2018-08-27,400000.0,36,15.77,839900.0,70000.0,0.0895,1,RENT,small_business,657.0,1,10,0.6825,0,Neha Chopra,53,GreenLeaf Pharma,Ranchi,True,False,False,True,False,itr,1,1,test
+A-0018303,2018-08-29,400000.0,36,14.05,952700.0,79400.0,0.0774,4,RENT,debt_consolidation,691.0,0,9,0.0168,0,Karan Das,44,GreenLeaf Pharma,Bhopal,True,False,False,False,False,,0,0,test
+A-0018355,2018-09-01,124600.0,36,12.46,365900.0,30500.0,0.1324,2,RENT,medical,745.0,0,13,0.2427,0,Deepak Mishra,38,Nova Digital Solutions,Delhi,True,False,False,False,False,salary_slip,1,0,test
+A-0018414,2018-09-05,144400.0,36,14.51,269100.0,22400.0,0.0237,5,RENT,car,696.0,0,9,0.5782,0,Sneha Sharma,21,Pinnacle Finance Services,Pune,True,False,False,False,False,salary_slip,1,0,test
+A-0018519,2018-09-14,400000.0,60,16.58,928600.0,77400.0,0.183,4,RENT,car,668.0,2,13,0.0633,0,Deepak Reddy,41,Metro Auto Parts,Nagpur,True,False,False,False,False,,0,0,test
+A-0018534,2018-09-15,120500.0,36,12.25,434000.0,36200.0,0.0947,7,RENT,debt_consolidation,692.0,0,10,0.5379,0,Kavya Chopra,40,Metro Auto Parts,Delhi,True,False,False,False,False,itr,1,0,test
+A-0018600,2018-09-18,211600.0,36,16.65,599000.0,49900.0,0.1525,4,RENT,credit_card,680.0,1,7,0.7553,1,Manish Patel,43,Metro Auto Parts,Ahmedabad,True,False,True,False,False,itr,1,1,test
+A-0018614,2018-09-20,280700.0,60,17.9,1229600.0,102500.0,0.0573,7,RENT,debt_consolidation,685.0,0,11,0.8221,0,Vivaan Jha,28,Horizon IT Services,Nagpur,False,False,False,False,False,itr,1,0,test
+A-0018729,2018-09-29,303600.0,36,14.4,1690400.0,140900.0,0.0323,2,RENT,small_business,688.0,1,10,0.6894,0,Anjali Jha,48,Kaveri Constructions,Ranchi,True,False,False,False,False,itr,1,0,test
+A-0018746,2018-09-30,43900.0,60,15.3,126600.0,10600.0,0.4152,7,RENT,small_business,673.0,0,11,0.6144,0,Isha Iyer,35,Indus Steel Traders,Delhi,True,False,False,False,False,salary_slip,1,0,test
+A-0018832,2018-10-06,161200.0,60,14.73,335100.0,27900.0,0.131,4,MORTGAGE,major_purchase,691.0,0,16,0.6703,0,Pooja Kumar,40,Apex Textiles Pvt Ltd,Ranchi,True,True,False,False,False,,0,1,test
+A-0018818,2018-10-06,99600.0,60,15.12,983200.0,81900.0,0.2087,5,MORTGAGE,credit_card,696.0,0,16,0.8599,0,Aarav Mishra,21,Apex Textiles Pvt Ltd,Pune,True,False,False,False,False,,0,0,test
+A-0018870,2018-10-09,161900.0,36,15.75,354300.0,29500.0,0.2338,1,MORTGAGE,major_purchase,673.0,0,15,1.1182,0,Meera Mishra,27,GreenLeaf Pharma,Patna,True,False,False,False,False,,0,0,test
+A-0018966,2018-10-16,209200.0,36,12.53,371800.0,31000.0,0.2046,10,MORTGAGE,major_purchase,706.0,0,12,0.5292,0,Aarav Mishra,29,Indus Steel Traders,Jaipur,True,False,False,False,False,,0,0,test
+A-0019001,2018-10-19,400000.0,36,17.13,885500.0,73800.0,0.3508,4,RENT,major_purchase,680.0,0,8,1.0484,0,Kavya Iyer,34,GreenLeaf Pharma,Bhopal,True,False,True,False,True,,0,1,test
+A-0019051,2018-10-22,127500.0,36,12.71,295500.0,24600.0,0.0099,5,OWN,debt_consolidation,731.0,0,11,0.3315,0,Kavya Sharma,41,Metro Auto Parts,Pune,True,False,False,False,False,,0,0,test
+A-0019161,2018-10-30,86300.0,36,13.22,228000.0,19000.0,0.2168,0,RENT,major_purchase,663.0,0,8,0.6843,0,Sneha Nair,28,Apex Textiles Pvt Ltd,Ranchi,True,False,False,False,False,,0,0,test
+A-0019238,2018-11-05,78000.0,36,12.05,674100.0,56200.0,0.1322,4,MORTGAGE,car,753.0,1,10,0.8198,0,Sneha Das,37,Cedar Foods Ltd,Patna,True,False,True,False,False,,0,1,test
+A-0019293,2018-11-09,163900.0,60,10.78,299800.0,25000.0,0.1757,10,RENT,other,755.0,0,15,1.0351,0,Manish Joshi,41,Delta Engineering Works,Nagpur,True,False,False,False,False,,0,0,test
+A-0019402,2018-11-15,291000.0,36,16.24,489700.0,40800.0,0.2524,8,RENT,car,693.0,0,11,0.57,1,Divya Joshi,46,Nova Digital Solutions,Mumbai,True,False,False,False,False,,0,0,test
+A-0019414,2018-11-16,51100.0,36,11.33,295100.0,24600.0,0.1897,8,RENT,medical,747.0,0,6,0.9649,0,Pooja Chopra,52,Indus Steel Traders,Pune,False,False,False,False,False,,0,0,test
+A-0019409,2018-11-16,53100.0,60,15.01,216000.0,18000.0,0.1122,6,RENT,medical,710.0,1,13,0.7542,0,Rahul Gupta,42,Horizon IT Services,Bhopal,True,True,False,False,False,,0,1,test
+A-0019427,2018-11-18,219900.0,36,21.97,765700.0,63800.0,0.1389,5,RENT,car,618.0,0,13,0.5052,1,Pooja Reddy,26,Orion Plastics,Jaipur,True,False,False,False,False,,0,0,test
+A-0019547,2018-11-27,400000.0,36,14.15,1526800.0,127200.0,0.1829,10,RENT,major_purchase,651.0,0,13,0.1198,0,Neha Iyer,25,Metro Auto Parts,Hyderabad,True,False,False,False,False,,0,0,test
+A-0019588,2018-12-01,119700.0,36,16.36,360700.0,30100.0,0.2492,3,RENT,credit_card,701.0,1,11,0.4177,1,Pooja Das,21,Falcon Retail Pvt Ltd,Pune,True,True,False,False,False,,0,1,test
+A-0019657,2018-12-06,185500.0,36,12.45,498300.0,41500.0,0.0341,2,RENT,debt_consolidation,722.0,0,16,0.4117,0,Priya Reddy,45,Horizon IT Services,Hyderabad,True,False,False,False,False,,0,0,test
+A-0019676,2018-12-07,159700.0,36,12.69,320400.0,26700.0,0.2619,6,RENT,small_business,691.0,1,13,0.394,0,Isha Verma,40,Cedar Foods Ltd,Ahmedabad,True,True,False,False,False,,0,1,test
+A-0019745,2018-12-12,92900.0,36,16.48,207700.0,17300.0,0.1781,6,RENT,debt_consolidation,657.0,0,10,0.637,0,Anjali Mehta,21,Cedar Foods Ltd,Patna,True,True,False,False,False,,0,1,test
+A-0019789,2018-12-16,200800.0,36,17.68,364000.0,30300.0,0.1012,5,OWN,credit_card,658.0,1,11,0.8616,1,Vivaan Reddy,31,Horizon IT Services,Mumbai,True,True,False,False,False,,0,1,test
+A-0019827,2018-12-19,79600.0,60,17.48,623800.0,52000.0,0.1801,7,RENT,other,633.0,0,11,0.8723,1,Karan Kumar,51,Lotus Hospitality,Bhopal,True,False,False,False,False,,0,0,test
+A-0019908,2018-12-23,340400.0,36,14.39,746100.0,62200.0,0.336,3,MORTGAGE,debt_consolidation,680.0,0,11,0.2687,1,Arjun Verma,21,Nova Digital Solutions,Mumbai,True,True,False,False,False,,0,1,test
+A-0019903,2018-12-23,142300.0,36,11.87,278800.0,23200.0,0.2997,3,MORTGAGE,debt_consolidation,703.0,0,11,0.2431,0,Karan Kumar,50,Delta Engineering Works,Patna,True,True,False,False,False,,0,1,test
+A-0019940,2018-12-26,153400.0,36,13.2,364500.0,30400.0,0.1824,9,RENT,major_purchase,714.0,0,13,0.4382,0,Ananya Chopra,34,Lotus Hospitality,Jaipur,True,False,False,False,False,itr,1,0,test
+A-0019948,2018-12-27,245300.0,60,10.95,1017600.0,84800.0,0.1952,5,RENT,credit_card,724.0,0,15,0.6949,0,Aarav Singh,47,Cedar Foods Ltd,Mumbai,True,False,False,False,False,bank_statement,1,0,test
+A-0019989,2018-12-30,180300.0,36,18.55,338400.0,28200.0,0.0502,8,RENT,home_improvement,626.0,0,14,0.469,0,Sanjay Verma,30,BrightPath Logistics,Pune,True,False,False,False,False,,0,0,test
