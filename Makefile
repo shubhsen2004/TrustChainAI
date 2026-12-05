@@ -16,7 +16,7 @@ api:
 	PYTHONPATH=src uvicorn api.main:app --reload --port 8000
 
 app:
-	PYTHONPATH=src streamlit run app/app.py
+	PYTHONPATH=src python -m streamlit run app/app.py
 
 test:
-	PYTHONPATH=src pytest -q
+	PYTHONPATH=src python -m pytest -q

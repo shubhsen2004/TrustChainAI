@@ -9,4 +9,5 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - run: PYTHONPATH=src pytest -q
+      - run: PYTHONPATH=src python -m pytest -q
+      - run: python scripts/demo_cases.py
