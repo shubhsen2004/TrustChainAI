@@ -1,0 +1,71 @@
+from collections.abc import Iterable, Mapping
+from dataclasses import dataclass
+from math import isfinite
+from pathlib import Path
+
+import pandas as pd
+import yaml
+
+from trustchain.decision.confidence import compose_confidence
+from trustchain.decision.engine import DecisionAssessment
+from trustchain.decision.policy import Decision, evaluate_policy
+from trustchain.evidence.conflict import Conflict, detect_conflicts
+from trustchain.evidence.extractor import extract_evidence
+from trustchain.evidence.missing import detect_missing
+from trustchain.models.risk_model import (
+    CATEGORICAL_FEATURES, NUMERIC_FEATURES, load_bundle, predict_pd,
+)
+from trustchain.schemas import Evidence
+
+
+@dataclass(frozen=True)
+class DecisionResult:
+    decision: Decision
+    assessment: DecisionAssessment
+    evidence: tuple[Evidence, ...]
+    conflicts: tuple[Conflict, ...]
+    missing_information: tuple[str, ...]
+
+
+class DecisionPipeline:
+    def __init__(self, bundle: dict, rules: list[dict], confidence_settings: dict):
+        self.bundle = bundle
+        self.rules = rules
+        self.confidence_settings = confidence_settings
+
+    @classmethod
+    def from_project(cls, root: str | Path) -> "DecisionPipeline":
+        root = Path(root)
+        config = yaml.safe_load((root / "configs/config.yaml").read_text(encoding="utf-8"))
+        policy = yaml.safe_load((root / "configs/policy_rules.yaml").read_text(encoding="utf-8"))
+        bundle = load_bundle(root / "artifacts/model/risk_bundle.joblib")
+        return cls(bundle, policy["rules"], config["confidence"])
+
+    def evaluate(self, applicant: Mapping[str, object], documents: Iterable[dict]) -> DecisionResult:
+        evidence = tuple(extract_evidence(documents))
+        conflicts = tuple(detect_conflicts(evidence))
+        missing = tuple(detect_missing(evidence))
+        kyc = [claim.value for claim in evidence if claim.source == "kyc" and claim.field == "kyc_verified"]
+        checks = evaluate_policy(applicant, bool(kyc) and all(kyc), self.rules)
+        calibrated_pd = None
+        confidence = None
+        if _has_model_inputs(applicant):
+            calibrated_pd = float(predict_pd(self.bundle, pd.DataFrame([dict(applicant)]))[0])
+            confidence = compose_confidence(
+                calibrated_pd, conflicts, len(missing),
+                conflict_penalty_weight=self.confidence_settings["conflict_penalty_weight"],
+                missing_penalty_per_item=self.confidence_settings["missing_penalty_per_item"],
+            )
+        assessment = DecisionAssessment(calibrated_pd, confidence, checks)
+        return DecisionResult(
+            assessment.decide(self.confidence_settings["refer_threshold"]),
+            assessment, evidence, conflicts, missing,
+        )
+
+
+def _has_model_inputs(applicant: Mapping[str, object]) -> bool:
+    numeric = (applicant.get(field) for field in NUMERIC_FEATURES if field != "loan_to_income")
+    return all(
+        isinstance(value, (float, int)) and not isinstance(value, bool) and isfinite(value)
+        for value in numeric
+    ) and all(isinstance(applicant.get(field), str) and applicant[field].strip() for field in CATEGORICAL_FEATURES)
