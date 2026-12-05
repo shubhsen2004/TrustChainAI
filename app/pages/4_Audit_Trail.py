@@ -2,7 +2,7 @@ from urllib.parse import quote
 
 import streamlit as st
 
-from app.api_client import request
+from trustchain.ui_client import request
 
 st.title("Audit trail")
 trace = st.session_state.get("decision_trace", {})

@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from app.api_client import request
+from trustchain.ui_client import request
 
 st.title("Apply")
 root = Path(__file__).resolve().parents[2]

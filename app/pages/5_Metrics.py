@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-from app.api_client import request
+from trustchain.ui_client import request
 
 st.title("Model metrics")
 metrics = request("GET", "/metrics").json()
