@@ -37,6 +37,8 @@ $env:PYTHONPATH = 'src'
 
 The demo script exercises an approval, a conflict referral, a hard policy rejection, and detection of an edited audit record. The replay assumes a 90-day outcome delay and fits a new calibrator using only outcomes available at the start of each month.
 
+The [three-minute backup walkthrough](artifacts/reports/trustchain-demo.mp4) shows the demo script output and explains the calibration and review metrics with captions.
+
 ## Container
 
 ```sh
