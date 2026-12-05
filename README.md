@@ -47,4 +47,8 @@ docker run --rm -p 8000:8000 -v trustchain-audit:/code/artifacts/audit_log trust
 
 The image serves the API. Run Streamlit separately and point its `API_URL` to the API address. The volume preserves decision and outcome records across container restarts.
 
+## Hosted demo
+
+Create a Render Blueprint from this repository's `main` branch. The included `render.yaml` starts Streamlit on the public service port and runs FastAPI on loopback in the same container. Use the public Streamlit URL to exercise the bundled synthetic samples. The free service uses ephemeral storage, so hosted audit records can disappear after a restart. [Render Blueprint reference](https://render.com/docs/blueprint-spec)
+
 See [architecture](docs/architecture.md), [limitations](docs/limitations.md), and the [demo script](docs/demo_script.md).

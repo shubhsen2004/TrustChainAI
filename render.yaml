@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: trustchain-demo
+    runtime: docker
+    plan: free
+    dockerCommand: python scripts/serve_demo.py
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: OMP_NUM_THREADS
+        value: "2"
+      - key: OPENBLAS_NUM_THREADS
+        value: "2"
