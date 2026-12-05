@@ -1,4 +1,4 @@
-from collections.abc import Iterable, Mapping
+from collections.abc import Callable, Iterable, Mapping
 from dataclasses import dataclass
 from math import isfinite
 from pathlib import Path
@@ -14,6 +14,7 @@ from trustchain.decision.engine import DecisionAssessment
 from trustchain.decision.policy import Decision, evaluate_policy
 from trustchain.evidence.conflict import Conflict, detect_conflicts
 from trustchain.evidence.extractor import extract_evidence
+from trustchain.evidence.gemini import configured_gemini
 from trustchain.evidence.missing import detect_missing
 from trustchain.models.risk_model import (
     CATEGORICAL_FEATURES, NUMERIC_FEATURES, load_bundle, predict_pd,
@@ -31,10 +32,14 @@ class DecisionResult:
 
 
 class DecisionPipeline:
-    def __init__(self, bundle: dict, rules: list[dict], confidence_settings: dict):
+    def __init__(
+        self, bundle: dict, rules: list[dict], confidence_settings: dict,
+        llm: Callable[[str, str], str] | None = None,
+    ):
         self.bundle = bundle
         self.rules = rules
         self.confidence_settings = confidence_settings
+        self.llm = llm
 
     def evaluate_and_record(
         self, applicant: Mapping[str, object], documents: Iterable[dict], chain: AuditChain,
@@ -51,10 +56,10 @@ class DecisionPipeline:
         config = yaml.safe_load((root / "configs/config.yaml").read_text(encoding="utf-8"))
         policy = yaml.safe_load((root / "configs/policy_rules.yaml").read_text(encoding="utf-8"))
         bundle = load_bundle(root / "artifacts/model/risk_bundle.joblib")
-        return cls(bundle, policy["rules"], config["confidence"])
+        return cls(bundle, policy["rules"], config["confidence"], llm=configured_gemini())
 
     def evaluate(self, applicant: Mapping[str, object], documents: Iterable[dict]) -> DecisionResult:
-        return self.evaluate_evidence(applicant, extract_evidence(documents))
+        return self.evaluate_evidence(applicant, extract_evidence(documents, self.llm))
 
     def evaluate_evidence(
         self, applicant: Mapping[str, object], claims: Iterable[Evidence],

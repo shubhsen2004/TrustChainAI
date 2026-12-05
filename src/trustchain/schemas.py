@@ -11,3 +11,4 @@ class Evidence:
     source: str
     reliability: float
     timestamp: date | None
+    extraction_method: str = "regex"

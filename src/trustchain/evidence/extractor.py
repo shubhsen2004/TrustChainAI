@@ -33,14 +33,16 @@ def extract_evidence(
             continue
         text = document.get("text", "")
         fields = extract_fields(source, text)
+        llm_fields = set()
         missing_fields = set(LABELS[source].values()) - fields.keys()
-        if llm is not None and missing_fields and text.strip():
+        if llm is not None and missing_fields and source != "kyc" and text.strip():
             try:
                 parsed = json.loads(llm(source, text))
                 if isinstance(parsed, dict):
                     for field in sorted(missing_fields):
                         if _valid(field, parsed.get(field)):
                             fields[field] = parsed[field]
+                            llm_fields.add(field)
             except Exception:
                 logger.warning("LLM evidence extraction failed for %s. Using regex fields.", source)
 
@@ -56,5 +58,6 @@ def extract_evidence(
                 source=source,
                 reliability=reliability,
                 timestamp=date.fromisoformat(timestamp) if timestamp else None,
+                extraction_method="llm" if field in llm_fields else "regex",
             ))
     return evidence

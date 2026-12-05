@@ -22,6 +22,8 @@ $env:PYTHONPATH = 'src'
 
 Open the Streamlit address printed in the terminal and select a sample applicant. Set `API_URL` in the Streamlit process environment if the API runs elsewhere. The committed sample and model bundle are sufficient to run the demo.
 
+To enable optional Gemini extraction, set `GEMINI_API_KEY` and `GEMINI_MODEL` in the API process environment. The API sends synthetic document text to Gemini only when the regex parser leaves evidence fields blank. Keep both values unset to run offline. KYC verification continues to use the document parser.
+
 ## Verify and reproduce
 
 ```powershell
