@@ -1,0 +1,13 @@
+# Hard rules. The model can never override these.
+rules:
+  - id: DTI_CAP
+    description: Debt-to-income ratio must not exceed 50 percent
+    max_dti: 0.50
+    on_fail: REJECT
+  - id: MIN_AGE
+    description: Applicant must be at least 21 years old
+    min_age: 21
+    on_fail: REJECT
+  - id: KYC_REQUIRED
+    description: KYC must be verified
+    on_fail: REFER_TO_HUMAN

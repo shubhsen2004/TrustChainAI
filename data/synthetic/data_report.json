@@ -1,0 +1,27 @@
+{
+  "source": "synthetic",
+  "n_applicants": 20000,
+  "n_documents": 93112,
+  "default_rate": 0.149,
+  "split_counts": {
+    "train": 10009,
+    "test": 9991
+  },
+  "default_rate_by_split": {
+    "test": 0.1452,
+    "train": 0.1529
+  },
+  "date_range": [
+    "2015-01-01",
+    "2018-12-30"
+  ],
+  "ground_truth_rates": {
+    "income_conflict": 0.1548,
+    "address_conflict": 0.0775,
+    "employer_conflict": 0.0563,
+    "stale_document": 0.0699,
+    "any_missing_document": 0.3125,
+    "kyc_not_verified": 0.0291,
+    "under_age": 0.0213
+  }
+}

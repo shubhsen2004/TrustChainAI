@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/.gitkeep
+artifacts/audit_log/*.jsonl
+.DS_Store
+
+data/synthetic/applicants.csv
+data/synthetic/documents.jsonl
