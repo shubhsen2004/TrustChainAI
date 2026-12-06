@@ -30,7 +30,7 @@ def test_replay_waits_for_outcomes(monkeypatch):
 def test_attribution_replays_without_each_claim(monkeypatch):
     from trustchain.models.risk_model import CATEGORICAL_FEATURES, NUMERIC_FEATURES
 
-    monkeypatch.setattr("trustchain.pipeline.predict_pd", lambda *_: [0.1])
+    monkeypatch.setattr("trustchain.pipeline.predict_scores", lambda *_: ([0.1], [0.1]))
     pipeline = DecisionPipeline({}, [{"id": "KYC_REQUIRED", "on_fail": "REFER_TO_HUMAN"}], {
         "conflict_penalty_weight": 0.5, "missing_penalty_per_item": 0.07, "refer_threshold": 0.60,
     })

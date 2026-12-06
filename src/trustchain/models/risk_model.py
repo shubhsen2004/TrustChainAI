@@ -6,6 +6,7 @@ Document-derived evidence is handled separately by the evidence layer.
 from __future__ import annotations
 
 import json
+import hashlib
 from pathlib import Path
 
 import joblib
@@ -150,11 +151,18 @@ def save_bundle(result: dict, out_dir: str | Path) -> Path:
 
 
 def load_bundle(path: str | Path) -> dict:
-    return joblib.load(path)
+    bundle = joblib.load(path)
+    bundle["base_model_version"] = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    bundle["calibration_version"] = "baseline"
+    return bundle
 
 
 def predict_pd(bundle: dict, df: pd.DataFrame) -> np.ndarray:
     """Calibrated probability of default for new applicants."""
+    return predict_scores(bundle, df)[1]
+
+
+def predict_scores(bundle: dict, df: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
     x = add_features(df)[bundle["features"]]
     raw = bundle["model"].predict_proba(x)[:, 1]
-    return bundle["calibrator"].predict(raw)
+    return raw, bundle["calibrator"].predict(raw)

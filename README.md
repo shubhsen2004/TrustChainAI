@@ -37,6 +37,10 @@ $env:PYTHONPATH = 'src'
 
 The demo script exercises an approval, a conflict referral, a hard policy rejection, and detection of an edited audit record. The replay assumes a 90-day outcome delay and fits a new calibrator using only outcomes available at the start of each month.
 
+Repayment outcomes recorded through the Audit page or `POST /outcome` now feed serving calibration. Once `feedback.min_samples` (default 100) distinct, eligible outcomes include both repaid and defaulted loans, subsequent decisions use a Platt calibrator fitted on their original raw scores. The base risk model stays fixed. Metrics shows the active calibration version and eligible sample count; its original test scores and historical replay remain separate from live calibration.
+
+Each new decision records its raw score, model fingerprint and calibration version. Historical decisions are never rewritten. Repeated identical outcomes are idempotent; conflicting outcomes return HTTP 409. Old decisions without raw scores, outcomes for another model bundle, and conflicting legacy feedback are excluded. Calibration is rebuilt from the verified audit log after a process restart, so preserve that log using persistent storage. This updates calibration from observed outcomes; it does not establish improved accuracy on unseen loans.
+
 The [three-minute backup walkthrough](artifacts/reports/trustchain-demo.mp4) shows the demo script output and explains the calibration and review metrics with captions.
 
 ## Container

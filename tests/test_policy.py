@@ -19,7 +19,7 @@ def test_hard_reject_takes_precedence_over_referral():
 
 
 def test_pipeline_uses_document_kyc_and_refers_with_missing_model_inputs(monkeypatch):
-    monkeypatch.setattr("trustchain.pipeline.predict_pd", lambda *_: [0.10])
+    monkeypatch.setattr("trustchain.pipeline.predict_scores", lambda *_: ([0.10], [0.10]))
     pipeline = DecisionPipeline({}, RULES, {
         "conflict_penalty_weight": 0.5,
         "missing_penalty_per_item": 0.07,

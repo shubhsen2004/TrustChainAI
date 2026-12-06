@@ -15,3 +15,6 @@ confidence:
 
 audit:
   chain_path: artifacts/audit_log/chain.jsonl
+
+feedback:
+  min_samples: 100

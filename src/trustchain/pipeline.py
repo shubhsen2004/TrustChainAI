@@ -17,7 +17,7 @@ from trustchain.evidence.extractor import extract_evidence
 from trustchain.evidence.gemini import configured_gemini
 from trustchain.evidence.missing import detect_missing
 from trustchain.models.risk_model import (
-    CATEGORICAL_FEATURES, NUMERIC_FEATURES, load_bundle, predict_pd,
+    CATEGORICAL_FEATURES, NUMERIC_FEATURES, load_bundle, predict_scores,
 )
 from trustchain.schemas import Evidence
 
@@ -29,6 +29,7 @@ class DecisionResult:
     evidence: tuple[Evidence, ...]
     conflicts: tuple[Conflict, ...]
     missing_information: tuple[str, ...]
+    raw_pd: float | None = None
 
 
 class DecisionPipeline:
@@ -70,9 +71,11 @@ class DecisionPipeline:
         kyc = [claim.value for claim in evidence if claim.source == "kyc" and claim.field == "kyc_verified"]
         checks = evaluate_policy(applicant, bool(kyc) and all(kyc), self.rules)
         calibrated_pd = None
+        raw_pd = None
         confidence = None
         if _has_model_inputs(applicant):
-            calibrated_pd = float(predict_pd(self.bundle, pd.DataFrame([dict(applicant)]))[0])
+            raw, calibrated = predict_scores(self.bundle, pd.DataFrame([dict(applicant)]))
+            raw_pd, calibrated_pd = float(raw[0]), float(calibrated[0])
             confidence = compose_confidence(
                 calibrated_pd, conflicts, len(missing),
                 conflict_penalty_weight=self.confidence_settings["conflict_penalty_weight"],
@@ -81,7 +84,7 @@ class DecisionPipeline:
         assessment = DecisionAssessment(calibrated_pd, confidence, checks)
         return DecisionResult(
             assessment.decide(self.confidence_settings["refer_threshold"]),
-            assessment, evidence, conflicts, missing,
+            assessment, evidence, conflicts, missing, raw_pd,
         )
 
 
