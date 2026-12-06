@@ -1,3 +1,4 @@
+from trustchain.ui_layout import setup
 from datetime import date
 
 import networkx as nx
@@ -7,6 +8,7 @@ import streamlit as st
 from trustchain.evidence.graph import build_evidence_graph
 from trustchain.schemas import Evidence
 
+setup()
 st.title("Evidence graph")
 trace = st.session_state.get("decision_trace")
 if trace is None:
