@@ -4,7 +4,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, UploadFile, File
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 import pandas as pd
@@ -13,6 +13,7 @@ import yaml
 from trustchain.audit.hashchain import AuditChain
 from trustchain.pipeline import DecisionPipeline
 from trustchain.feedback.serving import ServingCalibration
+from trustchain.evidence.uploads import extract_upload, MAX_BYTES
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -37,6 +38,15 @@ class Outcome(BaseModel):
 
 def create_app(root: Path = ROOT, audit_path: Path | None = None) -> FastAPI:
     app = FastAPI(title="TrustChain")
+
+    @app.post("/documents/extract")
+    def extract_document(file: UploadFile = File(...)) -> dict:
+        try:
+            return extract_upload(file.filename or "", file.file.read(MAX_BYTES + 1))
+        except ValueError as exc:
+            raise HTTPException(422, str(exc)) from exc
+        finally:
+            file.file.close()
 
     @lru_cache(maxsize=1)
     def pipeline() -> DecisionPipeline:

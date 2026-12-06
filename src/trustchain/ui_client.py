@@ -9,7 +9,7 @@ BASE_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
 
 def request(method: str, path: str, **kwargs):
     try:
-        timeout = 300 if method.upper() == "POST" and path == "/decide" else 15
+        timeout = 300 if method.upper() == "POST" and path in {"/decide", "/documents/extract"} else 15
         response = requests.request(method, f"{BASE_URL}{path}", timeout=timeout, **kwargs)
         response.raise_for_status()
         return response

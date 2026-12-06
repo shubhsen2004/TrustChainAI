@@ -16,3 +16,8 @@ python-dotenv
 pytest
 httpx
 filelock
+python-multipart
+pypdfium2
+pytesseract
+Pillow
+python-docx

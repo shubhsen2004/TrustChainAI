@@ -22,6 +22,10 @@ $env:PYTHONPATH = 'src'
 
 Open the Streamlit address printed in the terminal and select a sample applicant. Set `API_URL` in the Streamlit process environment if the API runs elsewhere. The committed sample and model bundle are sufficient to run the demo.
 
+The Apply page accepts a complete application JSON or up to five PDF, DOC, DOCX and image documents (PNG, JPG, WEBP, BMP, TIFF). In Upload documents, select each document type, extract and review its text, then enter the required applicant financial fields. PDF text is read directly; scanned PDF pages and photos use English Tesseract OCR. DOCX paragraphs and tables are supported; legacy DOC uses antiword. Image-only content inside Word documents must be exported as a PDF or photo first. Limits: 10 MB per file, 10 PDF pages, 12 megapixels per image and 100,000 extracted characters. Blurred or handwritten documents can produce inaccurate OCR; check amounts and KYC text before evaluation.
+
+Render's Docker image installs OCR and DOC tools automatically. Local users need Tesseract OCR and antiword on PATH (the standard Windows Tesseract installation path is also detected). `POST /documents/extract` accepts a multipart `file` and returns extracted text plus `read_method`. It does not retain the original file; reviewed text becomes evidence in the existing decision audit flow.
+
 For Groq extraction, set `GROQ_API_KEY` in the environment or project `.env`. `GROQ_MODEL` defaults to `openai/gpt-oss-120b`. Groq takes priority when its key is configured. Run `python scripts/test_groq.py` for a real synthetic extraction check with no regex fallback.
 
 Alternatively, enable Hugging Face extraction with `HF_TOKEN` (Inference Providers permission). `HF_MODEL` defaults to `openai/gpt-oss-120b`. The API sends document text to the selected provider when regex leaves fields blank; use synthetic documents for the demo. Without a configured provider or on request failure, regex extraction continues. KYC verification uses the document parser. Availability, quotas and charges depend on the provider account.
