@@ -1,0 +1,54 @@
+{
+  "applicant": {
+    "applicant_id": "DEMO-001",
+    "applicant_name": "Demo Applicant",
+    "age": 34,
+    "city": "Bengaluru",
+    "employer_name": "Apex Demo Services",
+    "loan_amnt": 204600,
+    "term_months": 36,
+    "int_rate": 11.16,
+    "annual_inc": 417600,
+    "monthly_income": 34800,
+    "dti_ratio": 0.2634,
+    "emp_length_years": 4,
+    "home_ownership": "RENT",
+    "purpose": "small_business",
+    "fico": 804,
+    "delinq_2yrs": 0,
+    "open_acc": 13,
+    "revol_util": 0.3751
+  },
+  "documents": [
+    {
+      "doc_id": "DEMO-001-application",
+      "doc_type": "application_form",
+      "doc_date": "2026-12-01",
+      "text": "SYNTHETIC DEMO APPLICATION\nApplicant Name: Demo Applicant\nAge: 34\nCity: Bengaluru\nEmployer: Apex Demo Services\nStated Monthly Income: INR 34,800\nLoan Amount Requested: INR 204,600\nTenure: 36 months"
+    },
+    {
+      "doc_id": "DEMO-001-salary",
+      "doc_type": "salary_slip",
+      "doc_date": "2026-11-30",
+      "text": "SYNTHETIC DEMO SALARY SLIP\nEmployee: Demo Applicant\nEmployer: Apex Demo Services\nNet Monthly Salary: INR 34,800"
+    },
+    {
+      "doc_id": "DEMO-001-bank",
+      "doc_type": "bank_statement",
+      "doc_date": "2026-11-30",
+      "text": "SYNTHETIC DEMO BANK SUMMARY\nAccount Holder: Demo Applicant\nRegistered City: Bengaluru\nAverage Monthly Credit: INR 34,800"
+    },
+    {
+      "doc_id": "DEMO-001-itr",
+      "doc_type": "itr",
+      "doc_date": "2026-11-15",
+      "text": "SYNTHETIC DEMO TAX SUMMARY\nTaxpayer: Demo Applicant\nTotal Annual Income: INR 417,600"
+    },
+    {
+      "doc_id": "DEMO-001-kyc",
+      "doc_type": "kyc",
+      "doc_date": "2026-12-01",
+      "text": "SYNTHETIC DEMO KYC RECORD\nApplicant Name: Demo Applicant\nKYC Status: VERIFIED"
+    }
+  ]
+}
