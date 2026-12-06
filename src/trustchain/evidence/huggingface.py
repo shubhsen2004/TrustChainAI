@@ -13,11 +13,15 @@ def configured_huggingface() -> Callable[[str, str], str] | None:
     model = os.getenv("HF_MODEL", "openai/gpt-oss-120b").strip()
     if not model:
         raise ValueError("HF_MODEL cannot be empty")
+    return chat_extractor(token, model, "https://router.huggingface.co/v1/chat/completions")
+
+
+def chat_extractor(token: str, model: str, endpoint: str) -> Callable[[str, str], str]:
 
     def extract(source: str, text: str) -> str:
         fields = ", ".join(LABELS[source].values())
         response = requests.post(
-            "https://router.huggingface.co/v1/chat/completions",
+            endpoint,
             headers={"Authorization": f"Bearer {token}"},
             json={
                 "model": model,

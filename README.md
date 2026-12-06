@@ -22,7 +22,9 @@ $env:PYTHONPATH = 'src'
 
 Open the Streamlit address printed in the terminal and select a sample applicant. Set `API_URL` in the Streamlit process environment if the API runs elsewhere. The committed sample and model bundle are sufficient to run the demo.
 
-To enable optional Hugging Face extraction, set `HF_TOKEN` (with Inference Providers permission) in the API process environment. `HF_MODEL` defaults to `openai/gpt-oss-120b` and can be changed to a supported chat model. The API sends document text to the inference provider when the regex parser leaves evidence fields blank; use synthetic documents for the demo. With no token or on provider failure, regex extraction continues. KYC verification continues to use the document parser. Provider availability, quotas and charges depend on the account.
+For Groq extraction, set `GROQ_API_KEY` in the environment or project `.env`. `GROQ_MODEL` defaults to `openai/gpt-oss-120b`. Groq takes priority when its key is configured. Run `python scripts/test_groq.py` for a real synthetic extraction check with no regex fallback.
+
+Alternatively, enable Hugging Face extraction with `HF_TOKEN` (Inference Providers permission). `HF_MODEL` defaults to `openai/gpt-oss-120b`. The API sends document text to the selected provider when regex leaves fields blank; use synthetic documents for the demo. Without a configured provider or on request failure, regex extraction continues. KYC verification uses the document parser. Availability, quotas and charges depend on the provider account.
 
 You can also copy `.env.example` to `.env` and set `HF_TOKEN` there. The API loads this file without overriding existing environment variables; `.env` is excluded from Git. Restart the API after changing credentials. Run `python scripts/test_huggingface.py` for a real synthetic extraction check that fails explicitly instead of using regex fallback.
 

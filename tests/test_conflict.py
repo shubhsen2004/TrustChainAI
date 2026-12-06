@@ -7,6 +7,7 @@ from trustchain.evidence.extractor import extract_evidence
 from trustchain.evidence.huggingface import configured_huggingface
 from trustchain.evidence.graph import build_evidence_graph
 from trustchain.evidence.missing import detect_missing
+from trustchain.evidence.llm import configured_llm
 
 
 def test_evidence_uses_text_and_builds_conflict_graph():
@@ -84,3 +85,36 @@ def test_configured_huggingface_fills_only_non_policy_gaps(monkeypatch):
 
     monkeypatch.setattr(requests, "post", timeout)
     assert [claim.value for claim in extract_evidence([salary], llm=model)] == ["Apex Ltd"]
+
+
+def test_groq_has_priority_and_failures_keep_regex(monkeypatch):
+    monkeypatch.setenv("GROQ_API_KEY", "groq-test-key")
+    monkeypatch.setenv("GROQ_MODEL", "openai/gpt-oss-120b")
+    monkeypatch.setenv("HF_TOKEN", "hf-test-key")
+    calls = []
+
+    class Response:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"choices": [{"message": {"content": '{"monthly_income": 50000}'}}]}
+
+    def respond(url, **kwargs):
+        calls.append((url, kwargs))
+        return Response()
+
+    monkeypatch.setattr(requests, "post", respond)
+    extract = configured_llm()
+    salary = {"doc_type": "salary_slip", "doc_id": "salary", "text": "Employer: Apex Ltd\nSalary is 50,000 per month"}
+    claims = extract_evidence([salary], extract)
+    assert {c.field: c.value for c in claims} == {"employer": "Apex Ltd", "monthly_income": 50000}
+    assert calls[0][0] == "https://api.groq.com/openai/v1/chat/completions"
+    assert calls[0][1]["headers"]["Authorization"] == "Bearer groq-test-key"
+
+    def reject(*args, **kwargs):
+        raise requests.HTTPError
+
+    monkeypatch.setattr(requests, "post", reject)
+    assert [c.value for c in extract_evidence([salary], extract)] == ["Apex Ltd"]
+    assert len(calls) == 1
