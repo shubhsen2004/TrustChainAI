@@ -4,7 +4,7 @@ import requests
 
 from trustchain.evidence.conflict import detect_conflicts
 from trustchain.evidence.extractor import extract_evidence
-from trustchain.evidence.gemini import configured_gemini
+from trustchain.evidence.huggingface import configured_huggingface
 from trustchain.evidence.graph import build_evidence_graph
 from trustchain.evidence.missing import detect_missing
 
@@ -47,11 +47,11 @@ def test_llm_can_fill_missing_fields_and_regex_survives_bad_json():
     assert [claim.value for claim in claims] == ["Apex Ltd"]
 
 
-def test_configured_gemini_fills_only_non_policy_gaps(monkeypatch):
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    monkeypatch.setenv("GEMINI_MODEL", "test-model")
-    assert configured_gemini() is None
-    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+def test_configured_huggingface_fills_only_non_policy_gaps(monkeypatch):
+    monkeypatch.delenv("HF_TOKEN", raising=False)
+    monkeypatch.setenv("HF_MODEL", "test/model")
+    assert configured_huggingface() is None
+    monkeypatch.setenv("HF_TOKEN", "test-key")
     calls = []
 
     class Response:
@@ -59,27 +59,28 @@ def test_configured_gemini_fills_only_non_policy_gaps(monkeypatch):
             return None
 
         def json(self):
-            return {"candidates": [{"content": {"parts": [{"text": '{"monthly_income": 50000}'}]}}]}
+            return {"choices": [{"message": {"content": '{"monthly_income": 50000}'}}]}
 
     def respond(url, **kwargs):
         calls.append((url, kwargs))
         return Response()
 
     monkeypatch.setattr(requests, "post", respond)
-    gemini = configured_gemini()
+    model = configured_huggingface()
     salary = {"doc_type": "salary_slip", "doc_id": "salary", "text": "Employer: Apex Ltd\nSalary is 50,000 per month"}
     kyc = {"doc_type": "kyc", "doc_id": "kyc", "text": "Identity record without verified status"}
-    claims = extract_evidence([salary, kyc], llm=gemini)
+    claims = extract_evidence([salary, kyc], llm=model)
     assert [(claim.field, claim.extraction_method) for claim in claims] == [
         ("employer", "regex"), ("monthly_income", "llm"),
     ]
     [(url, payload)] = calls
-    assert url.endswith("/test-model:generateContent")
-    assert payload["headers"]["x-goog-api-key"] == "test-key"
-    assert payload["json"]["generationConfig"]["responseMimeType"] == "application/json"
+    assert url == "https://router.huggingface.co/v1/chat/completions"
+    assert payload["headers"]["Authorization"] == "Bearer test-key"
+    assert payload["json"]["model"] == "test/model"
+    assert payload["json"]["response_format"] == {"type": "json_object"}
 
     def timeout(*args, **kwargs):
         raise requests.Timeout
 
     monkeypatch.setattr(requests, "post", timeout)
-    assert [claim.value for claim in extract_evidence([salary], llm=gemini)] == ["Apex Ltd"]
+    assert [claim.value for claim in extract_evidence([salary], llm=model)] == ["Apex Ltd"]

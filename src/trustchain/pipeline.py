@@ -14,7 +14,7 @@ from trustchain.decision.engine import DecisionAssessment
 from trustchain.decision.policy import Decision, evaluate_policy
 from trustchain.evidence.conflict import Conflict, detect_conflicts
 from trustchain.evidence.extractor import extract_evidence
-from trustchain.evidence.gemini import configured_gemini
+from trustchain.evidence.huggingface import configured_huggingface
 from trustchain.evidence.missing import detect_missing
 from trustchain.models.risk_model import (
     CATEGORICAL_FEATURES, NUMERIC_FEATURES, load_bundle, predict_scores,
@@ -65,7 +65,7 @@ class DecisionPipeline:
         config = yaml.safe_load((root / "configs/config.yaml").read_text(encoding="utf-8"))
         policy = yaml.safe_load((root / "configs/policy_rules.yaml").read_text(encoding="utf-8"))
         bundle = load_bundle(root / "artifacts/model/risk_bundle.joblib")
-        return cls(bundle, policy["rules"], config["confidence"], llm=configured_gemini())
+        return cls(bundle, policy["rules"], config["confidence"], llm=configured_huggingface())
 
     def evaluate(self, applicant: Mapping[str, object], documents: Iterable[dict]) -> DecisionResult:
         return self.evaluate_evidence(applicant, extract_evidence(documents, self.llm))

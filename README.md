@@ -22,7 +22,7 @@ $env:PYTHONPATH = 'src'
 
 Open the Streamlit address printed in the terminal and select a sample applicant. Set `API_URL` in the Streamlit process environment if the API runs elsewhere. The committed sample and model bundle are sufficient to run the demo.
 
-To enable optional Gemini extraction, set `GEMINI_API_KEY` and `GEMINI_MODEL` in the API process environment. The API sends synthetic document text to Gemini only when the regex parser leaves evidence fields blank. Keep both values unset to run offline. KYC verification continues to use the document parser.
+To enable optional Hugging Face extraction, set `HF_TOKEN` (with Inference Providers permission) in the API process environment. `HF_MODEL` defaults to `openai/gpt-oss-120b` and can be changed to a supported chat model. The API sends document text to the inference provider when the regex parser leaves evidence fields blank; use synthetic documents for the demo. With no token or on provider failure, regex extraction continues. KYC verification continues to use the document parser. Provider availability, quotas and charges depend on the account.
 
 ## Verify and reproduce
 
