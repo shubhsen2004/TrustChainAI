@@ -7,6 +7,19 @@ from fastapi.testclient import TestClient
 from streamlit.testing.v1 import AppTest
 
 from api.main import create_app
+from trustchain.audit.hashchain import AuditChain
+
+
+def test_external_audit_path_survives_app_restart(tmp_path, monkeypatch):
+    root = Path(__file__).resolve().parents[1]
+    path = tmp_path / "persistent" / "chain.jsonl"
+    monkeypatch.setenv("AUDIT_CHAIN_PATH", str(path))
+    log = AuditChain(path)
+    trace = log.append({"decision_id": "persisted", "decision": "APPROVE"})
+    for _ in range(2):
+        client = TestClient(create_app(root))
+        assert client.get("/audit/persisted").json()["trace"] == trace
+        assert client.get("/verify-chain").json()["valid"]
 
 
 def test_application_outcome_and_audit_round_trip(tmp_path):

@@ -1,4 +1,5 @@
 from functools import lru_cache
+import os
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Literal
@@ -48,7 +49,10 @@ def create_app(root: Path = ROOT, audit_path: Path | None = None) -> FastAPI:
 
     def chain() -> AuditChain:
         settings = yaml.safe_load((root / "configs/config.yaml").read_text(encoding="utf-8"))
-        return AuditChain(audit_path if audit_path is not None else root / settings["audit"]["chain_path"])
+        path = audit_path if audit_path is not None else root / os.getenv(
+            "AUDIT_CHAIN_PATH", settings["audit"]["chain_path"],
+        )
+        return AuditChain(path)
 
     def records() -> list[dict]:
         try:

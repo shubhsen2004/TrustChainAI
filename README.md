@@ -62,3 +62,5 @@ The image serves the API. Run Streamlit separately and point its `API_URL` to th
 Create a Render Blueprint from this repository's `main` branch. The included `render.yaml` starts Streamlit on the public service port and runs FastAPI on loopback in the same container. Use the public Streamlit URL to exercise the bundled synthetic samples. The free service uses ephemeral storage, so hosted audit records can disappear after a restart. [Render Blueprint reference](https://render.com/docs/blueprint-spec)
 
 See [architecture](docs/architecture.md), [limitations](docs/limitations.md), and the [demo script](docs/demo_script.md).
+
+For a persistent Render deployment, use a paid service with a disk mounted at `/var/data` and set `AUDIT_CHAIN_PATH=/var/data/trustchain/chain.jsonl`. Existing records must be copied to that path before switching; changing the path alone starts a new log. Keep the service on one instance because the JSONL log uses a filesystem lock. The default free Blueprint remains ephemeral. Local Docker users can keep using the named volume shown above without any hosting charge.
