@@ -24,6 +24,8 @@ Open the Streamlit address printed in the terminal and select a sample applicant
 
 To enable optional Hugging Face extraction, set `HF_TOKEN` (with Inference Providers permission) in the API process environment. `HF_MODEL` defaults to `openai/gpt-oss-120b` and can be changed to a supported chat model. The API sends document text to the inference provider when the regex parser leaves evidence fields blank; use synthetic documents for the demo. With no token or on provider failure, regex extraction continues. KYC verification continues to use the document parser. Provider availability, quotas and charges depend on the account.
 
+You can also copy `.env.example` to `.env` and set `HF_TOKEN` there. The API loads this file without overriding existing environment variables; `.env` is excluded from Git. Restart the API after changing credentials. Run `python scripts/test_huggingface.py` for a real synthetic extraction check that fails explicitly instead of using regex fallback.
+
 ## Verify and reproduce
 
 ```powershell

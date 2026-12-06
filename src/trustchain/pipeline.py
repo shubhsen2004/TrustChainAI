@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 import yaml
+from dotenv import load_dotenv
 
 from trustchain.audit.hashchain import AuditChain
 from trustchain.audit.trace import build_trace
@@ -62,6 +63,7 @@ class DecisionPipeline:
     @classmethod
     def from_project(cls, root: str | Path) -> "DecisionPipeline":
         root = Path(root)
+        load_dotenv(root / ".env", override=False)
         config = yaml.safe_load((root / "configs/config.yaml").read_text(encoding="utf-8"))
         policy = yaml.safe_load((root / "configs/policy_rules.yaml").read_text(encoding="utf-8"))
         bundle = load_bundle(root / "artifacts/model/risk_bundle.joblib")
