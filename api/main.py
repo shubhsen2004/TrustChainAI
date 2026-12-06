@@ -104,6 +104,34 @@ def create_app(root: Path = ROOT, audit_path: Path | None = None) -> FastAPI:
         valid, broken_at = chain().verify()
         return {"valid": valid, "broken_at": broken_at}
 
+    @app.get("/attributions")
+    def attributions() -> dict:
+        decisions = {}
+        outcomes = {}
+        for entry in records():
+            key = entry.get("decision_id")
+            if "decision" in entry:
+                decisions[key] = entry
+            elif entry.get("event") == "outcome" and key in decisions:
+                outcomes.setdefault(key, set()).add(entry.get("default"))
+        rows = []
+        unavailable = 0
+        for key, values in outcomes.items():
+            if len(values) != 1 or not values.issubset({0, 1}):
+                unavailable += 1
+                continue
+            decision = decisions[key]
+            snapshots = decision.get("attribution_by_outcome")
+            if snapshots is None:
+                unavailable += 1
+                continue
+            outcome = next(iter(values))
+            attribution = snapshots.get(str(outcome))
+            if attribution:
+                rows.append({"decision_id": key, "decision": decision["decision"],
+                             "default": outcome, **attribution})
+        return {"errors": rows, "outcomes_recorded": len(outcomes), "unavailable": unavailable}
+
     @app.get("/metrics")
     def metrics() -> dict:
         data = pd.read_json(root / "artifacts/model/metrics.json", typ="series").to_dict()

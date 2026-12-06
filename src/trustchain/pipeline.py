@@ -46,7 +46,15 @@ class DecisionPipeline:
         self, applicant: Mapping[str, object], documents: Iterable[dict], chain: AuditChain,
     ) -> dict:
         result = self.evaluate(applicant, documents)
-        trace = chain.append(build_trace(result, self.bundle, self.confidence_settings))
+        from dataclasses import asdict
+        from trustchain.audit.attribution import attribute_error
+
+        trace = build_trace(result, self.bundle, self.confidence_settings)
+        trace["attribution_by_outcome"] = {}
+        for outcome in (0, 1):
+            attribution = attribute_error(self, applicant, result, outcome)
+            trace["attribution_by_outcome"][str(outcome)] = asdict(attribution) if attribution else None
+        trace = chain.append(trace)
         if not trace["audit_checks"]["invariants_passed"]:
             raise ValueError(f"Decision {trace['decision_id']} failed its audit")
         return trace

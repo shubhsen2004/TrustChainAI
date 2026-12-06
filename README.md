@@ -41,6 +41,8 @@ Repayment outcomes recorded through the Audit page or `POST /outcome` now feed s
 
 Each new decision records its raw score, model fingerprint and calibration version. Historical decisions are never rewritten. Repeated identical outcomes are idempotent; conflicting outcomes return HTTP 409. Old decisions without raw scores, outcomes for another model bundle, and conflicting legacy feedback are excluded. Calibration is rebuilt from the verified audit log after a process restart, so preserve that log using persistent storage. This updates calibration from observed outcomes; it does not establish improved accuracy on unseen loans.
 
+The Metrics page displays error attribution for recorded outcomes using evidence-removal analyses captured at decision time. Existing decisions without these snapshots are counted as unavailable. Categories are diagnostic heuristics, not causal findings; repayment outcomes for rejected applications may not be observable and should not be assumed.
+
 The [three-minute backup walkthrough](artifacts/reports/trustchain-demo.mp4) shows the demo script output and explains the calibration and review metrics with captions.
 
 ## Container

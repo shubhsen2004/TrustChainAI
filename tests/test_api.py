@@ -27,6 +27,12 @@ def test_application_outcome_and_audit_round_trip(tmp_path):
     audit = client.get(f"/audit/{decision_id}").json()
     assert audit["trace"]["hash"] == trace["hash"]
     assert audit["outcomes"][0]["default"] == 1
+    report = client.get("/attributions").json()
+    assert report["outcomes_recorded"] == 1
+    expected = trace["attribution_by_outcome"]["1"]
+    assert len(report["errors"]) == int(expected is not None)
+    if expected:
+        assert report["errors"][0]["category"] == expected["category"]
     assert client.get("/verify-chain").json() == {"valid": True, "broken_at": None}
     assert client.get("/metrics").json()["replay"]
     assert client.get("/metrics/chart/risk_coverage").headers["content-type"] == "image/png"

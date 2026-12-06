@@ -16,6 +16,16 @@ st.caption(
     "both repaid and defaulted loans required"
 )
 st.code(serving["calibration_version"], language=None)
+st.subheader("Recorded outcome error attribution")
+attributions = request("GET", "/attributions").json()
+st.caption("Diagnostic categories use the decision-time evidence and rules. They are not proof of cause. Outcomes for rejected applications must be interpreted with care.")
+st.write(f"{attributions['outcomes_recorded']} decisions with outcomes · {attributions['unavailable']} unavailable for attribution")
+if attributions["errors"]:
+    errors = pd.DataFrame(attributions["errors"])
+    st.bar_chart(errors["category"].value_counts())
+    st.dataframe(errors, hide_index=True)
+else:
+    st.info("No attributable decision errors in recorded outcomes yet.")
 st.subheader("Original model evaluation")
 st.dataframe(pd.DataFrame(metrics["test_metrics"]).T)
 for chart in ("reliability_diagram", "risk_coverage"):
