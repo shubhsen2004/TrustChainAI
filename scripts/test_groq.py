@@ -22,7 +22,7 @@ def main() -> int:
         extract = configured_llm()
         result = json.loads(extract(
             "salary_slip",
-            "Synthetic test document. Employer: Apex Ltd. The employee earns INR 50,000 per month.",
+            "Synthetic test document\nEmployer: Apex Ltd\nThe employee earns INR 50,000 per month.",
         ))
         if result.get("monthly_income") != 50000 or result.get("employer") != "Apex Ltd":
             print("Groq responded, but the synthetic extraction check failed.")
